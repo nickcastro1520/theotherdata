@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-27T19:59:47.241Z",
+ "generatedAt": "2026-11-28T18:58:43.817Z",
  "windowDays": 30,
  "indexDaysRead": 20,
- "count": 242,
+ "count": 240,
  "unmappedFilings": 30,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
@@ -1926,22 +1926,6 @@
    "form": "NT 10-K",
    "filed": "2026-10-29",
    "link": "https://www.sec.gov/Archives/edgar/data/1584693/000149315226049305/0001493152-26-049305-index.htm"
-  },
-  {
-   "ticker": "HFUS",
-   "company": "Hartford Creative Group, Inc.",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-10-28",
-   "link": "https://www.sec.gov/Archives/edgar/data/1482554/000149315226049020/0001493152-26-049020-index.htm"
-  },
-  {
-   "ticker": "PHCI",
-   "company": "Panamera Holdings Corp",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-10-28",
-   "link": "https://www.sec.gov/Archives/edgar/data/1620749/000164033426001695/0001640334-26-001695-index.htm"
   }
  ]
 }
