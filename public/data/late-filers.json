@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-28T18:58:43.817Z",
+ "generatedAt": "2026-11-29T19:19:56.510Z",
  "windowDays": 30,
- "indexDaysRead": 20,
- "count": 240,
- "unmappedFilings": 30,
+ "indexDaysRead": 19,
+ "count": 236,
+ "unmappedFilings": 29,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
@@ -1894,38 +1894,6 @@
    "form": "NT 10-K",
    "filed": "2026-10-30",
    "link": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826008166/0001683168-26-008166-index.htm"
-  },
-  {
-   "ticker": "CIIT",
-   "company": "Tianci International, Inc.",
-   "exchange": "Nasdaq",
-   "form": "NT 10-K",
-   "filed": "2026-10-29",
-   "link": "https://www.sec.gov/Archives/edgar/data/1557798/000168316826008163/0001683168-26-008163-index.htm"
-  },
-  {
-   "ticker": "CRSF",
-   "company": "Crisp Momentum Inc.",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-10-29",
-   "link": "https://www.sec.gov/Archives/edgar/data/924396/000149315226049266/0001493152-26-049266-index.htm"
-  },
-  {
-   "ticker": "NMEX",
-   "company": "NORTHERN MINERALS & EXPLORATION LTD.",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-10-29",
-   "link": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926033881/0001437749-26-033881-index.htm"
-  },
-  {
-   "ticker": "SSGC",
-   "company": "SafeSpace Global Corp",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-10-29",
-   "link": "https://www.sec.gov/Archives/edgar/data/1584693/000149315226049305/0001493152-26-049305-index.htm"
   }
  ]
 }
