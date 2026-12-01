@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-29T19:19:56.510Z",
+ "generatedAt": "2026-12-01T00:08:04.056Z",
  "windowDays": 30,
- "indexDaysRead": 19,
- "count": 236,
- "unmappedFilings": 29,
+ "indexDaysRead": 18,
+ "count": 228,
+ "unmappedFilings": 33,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
@@ -560,14 +560,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1192323/000149315226052660/0001493152-26-052660-index.htm"
   },
   {
-   "ticker": "SUIC",
-   "company": "SUIC Worldwide Holdings Ltd.",
-   "exchange": "OTC",
-   "form": "NT 10-Q",
-   "filed": "2026-11-17",
-   "link": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007087/0001477932-26-007087-index.htm"
-  },
-  {
    "ticker": "TOMZ",
    "company": "TOMI Environmental Solutions, Inc.",
    "exchange": "Nasdaq",
@@ -686,14 +678,6 @@
    "form": "NT 10-Q",
    "filed": "2026-11-16",
    "link": "https://www.sec.gov/Archives/edgar/data/1893219/000121390026120621/0001213900-26-120621-index.htm"
-  },
-  {
-   "ticker": "ACBM",
-   "company": "ACRO BIOMEDICAL CO., LTD.",
-   "exchange": "OTC",
-   "form": "NT 10-Q",
-   "filed": "2026-11-16",
-   "link": "https://www.sec.gov/Archives/edgar/data/1622996/000164033426001824/0001640334-26-001824-index.htm"
   },
   {
    "ticker": "ACUT",
@@ -920,14 +904,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226052300/0001493152-26-052300-index.htm"
   },
   {
-   "ticker": "CLUS",
-   "company": "Cluster Group Holdings Ltd Co",
-   "exchange": "OTC",
-   "form": "NT 10-Q",
-   "filed": "2026-11-16",
-   "link": "https://www.sec.gov/Archives/edgar/data/1346287/000168316826008769/0001683168-26-008769-index.htm"
-  },
-  {
    "ticker": "CNTY",
    "company": "CENTURY CASINOS INC /CO/",
    "exchange": "Nasdaq",
@@ -1142,14 +1118,6 @@
    "form": "NT 10-Q",
    "filed": "2026-11-16",
    "link": "https://www.sec.gov/Archives/edgar/data/1009919/000168316826008823/0001683168-26-008823-index.htm"
-  },
-  {
-   "ticker": "IXAQF",
-   "company": "IX Acquisition Corp.",
-   "exchange": "OTC",
-   "form": "NT 10-Q",
-   "filed": "2026-11-16",
-   "link": "https://www.sec.gov/Archives/edgar/data/1852019/000110465926128265/0001104659-26-128265-index.htm"
   },
   {
    "ticker": "KSEZ",
@@ -1862,38 +1830,6 @@
    "form": "NT 10-Q",
    "filed": "2026-11-02",
    "link": "https://www.sec.gov/Archives/edgar/data/1171759/000162828026068898/0001628280-26-068898-index.htm"
-  },
-  {
-   "ticker": "BIAI",
-   "company": "Bitari Inc",
-   "exchange": null,
-   "form": "NT 10-K",
-   "filed": "2026-10-30",
-   "link": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526005091/0001185185-26-005091-index.htm"
-  },
-  {
-   "ticker": "CLEV",
-   "company": "Concrete Leveling Systems Inc",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-10-30",
-   "link": "https://www.sec.gov/Archives/edgar/data/1414382/000147793226006529/0001477932-26-006529-index.htm"
-  },
-  {
-   "ticker": "GAFC",
-   "company": "Guru App Factory Corp",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-10-30",
-   "link": "https://www.sec.gov/Archives/edgar/data/1989788/000168316826008206/0001683168-26-008206-index.htm"
-  },
-  {
-   "ticker": "NPLY",
-   "company": "Naploy Corp.",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-10-30",
-   "link": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826008166/0001683168-26-008166-index.htm"
   }
  ]
 }
