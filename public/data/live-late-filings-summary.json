@@ -1,11 +1,11 @@
 {
  "since": "2026-10-20",
- "updatedAt": "2026-12-01T00:08:06+00:00",
+ "updatedAt": "2026-12-02T09:06:05+00:00",
  "holdingDays": 63,
- "logged": 236,
- "scorable": 169,
+ "logged": 238,
+ "scorable": 171,
  "scored": 0,
- "pending": 169,
+ "pending": 171,
  "noPrice": 0,
  "avgGap": null,
  "avgGapCI": null,
@@ -17,7 +17,8 @@
  "gaps": [
   "2026-10-28",
   "2026-10-29",
-  "2026-10-30"
+  "2026-10-30",
+  "2026-12-01"
  ],
  "monthlyTNote": "Newey-West t of the average gap by filing month; shown only once there are 24+ months"
 }
