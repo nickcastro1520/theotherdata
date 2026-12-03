@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-02T09:06:04.285Z",
+ "generatedAt": "2026-12-03T13:32:14.150Z",
  "windowDays": 30,
  "indexDaysRead": 20,
- "count": 232,
- "unmappedFilings": 35,
+ "count": 230,
+ "unmappedFilings": 36,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
@@ -472,14 +472,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1781162/000114036126044415/0001140361-26-044415-index.htm"
   },
   {
-   "ticker": "NCL",
-   "company": "Northann Corp.",
-   "exchange": null,
-   "form": "NT 10-Q",
-   "filed": "2026-11-17",
-   "link": "https://www.sec.gov/Archives/edgar/data/1923780/000157587226000802/0001575872-26-000802-index.htm"
-  },
-  {
    "ticker": "NIKI",
    "company": "Niki BioSolutions, Inc.",
    "exchange": "Nasdaq",
@@ -728,6 +720,14 @@
    "link": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226052207/0001493152-26-052207-index.htm"
   },
   {
+   "ticker": "AGXI",
+   "company": "Athena Technology Acquisition Corp. II",
+   "exchange": "Nasdaq",
+   "form": "NT 10-Q",
+   "filed": "2026-11-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/1882198/000121390026120747/0001213900-26-120747-index.htm"
+  },
+  {
    "ticker": "AIBT",
    "company": "AIBOTICS THERAPIES, INC.",
    "exchange": "OTC",
@@ -774,14 +774,6 @@
    "form": "NT 10-Q",
    "filed": "2026-11-16",
    "link": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226052513/0001493152-26-052513-index.htm"
-  },
-  {
-   "ticker": "ATEK",
-   "company": "Athena Technology Acquisition Corp. II",
-   "exchange": "OTC",
-   "form": "NT 10-Q",
-   "filed": "2026-11-16",
-   "link": "https://www.sec.gov/Archives/edgar/data/1882198/000121390026120747/0001213900-26-120747-index.htm"
   },
   {
    "ticker": "ATXG",
@@ -1854,14 +1846,6 @@
    "form": "NT 10-Q",
    "filed": "2026-11-05",
    "link": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000074/0001655210-26-000074-index.htm"
-  },
-  {
-   "ticker": "RRGB",
-   "company": "RED ROBIN GOURMET BURGERS INC",
-   "exchange": "Nasdaq",
-   "form": "NT 10-Q",
-   "filed": "2026-11-02",
-   "link": "https://www.sec.gov/Archives/edgar/data/1171759/000162828026068898/0001628280-26-068898-index.htm"
   }
  ]
 }
