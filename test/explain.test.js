@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { adviceHit, validateSummary, directionConflict, buildPrompt, storedSummaryProblem } from "../lib/explain.js";
 import { summarize, templateImpactText } from "../lib/analyze.js";
+import { TICKERS } from "../lib/catalog.js";
 
 test("advice filter: ordinary business words are not advice (the COST false positive)", () => {
   assert.equal(adviceHit("Pricier eggs push shoppers toward bulk-buying, which could help Costco."), null);
@@ -11,11 +12,50 @@ test("advice filter: ordinary business words are not advice (the COST false posi
   assert.equal(validateSummary("These offbeat signals give a mixed picture for Costco. Cheaper eggs ease bulk-buying pressure, a notable headwind.", facts), null);
 });
 
+test("advice filter: incidental buy/sell wording is not advice, including in quotes", () => {
+  const ok = [
+    "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
+    "Palantir sells software to governments and big companies.",
+    "Stocks sell-off as yields jump",
+    "A retailer said it has \"more ad space to sell.\"",
+    "Apple sells a lot of hardware through retailers.",
+    "When shoppers spend more on apparel, there is more room for Nike to sell at full price.",
+    "People renovate when they buy, sell, or refinance.",
+    "Costco's membership pitch gets easier to sell.",
+    "Education only. Not financial advice. Nothing here tells you to buy or sell anything.",
+  ];
+  for (const t of ok) assert.equal(adviceHit(t), null, t);
+});
+
 test("advice filter: still blocks trade calls and price predictions", () => {
   assert.ok(adviceHit("Investors should sell the stock now."));
   assert.ok(adviceHit("This is a great time to buy."));
   assert.ok(adviceHit("The stock will rise next month."));
   assert.ok(adviceHit("Signals look bullish for Amazon."));
+  const calls = [
+    "you should sell",
+    "sell TSLA",
+    "buy now",
+    "time to buy",
+    "we recommend buying",
+    "strong buy",
+    "strong sell",
+    "the signal leans up",
+    "this reading leans down",
+    "An analyst wrote, \"you should sell TSLA.\"",
+    "The note said \"strong buy\" on the stock.",
+  ];
+  for (const t of calls) assert.ok(adviceHit(t), t);
+});
+
+test("advice filter: curated signal copy has no advice phrasing", () => {
+  for (const t of TICKERS) {
+    for (const s of t.signals || []) {
+      for (const [k, v] of Object.entries(s)) {
+        if (typeof v === "string") assert.equal(adviceHit(v), null, `${t.ticker}/${s.id} ${k}: ${v}`);
+      }
+    }
+  }
 });
 
 test("direction check: tailwind lean rejects a 'mixed' summary (the JPM bug)", () => {

@@ -7,11 +7,14 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { buildDigestData, loadDigestInputs, renderDigestHtml, renderDigestText, renderConfirmEmail, isoWeek } from "../lib/digest.js";
 import { MemoryStore, makeToken, readToken, addPending, confirmKey, removeKey, emailKey, validEmail, getByKey } from "../lib/subscribers.js";
+import { adviceHit } from "../lib/explain.js";
 import "../public/news-filter.js";
 
 const inputs = await loadDigestInputs(new URL("../public/data", import.meta.url).pathname);
-const advice = /\b(buy|sell)\b/i;
-const outsideDisclaimer = (s) => s.split(/\n|<\/p>|<\/div>/).filter((l) => advice.test(l) && !/(not|never|nothing)\b/i.test(l));
+// Disclaimers may mention buy/sell ("nothing here tells you to buy or sell").
+// Everything else is checked for advice phrasing, not bare "buy"/"sell" words.
+const DISCLAIMER_LINE = /(not financial advice|education only|not advice to buy or sell|tells you to buy or sell|never says to buy or sell|nothing here tells you)/i;
+const outsideDisclaimer = (s) => s.split(/\n|<\/p>|<\/div>/).filter((l) => !DISCLAIMER_LINE.test(l) && adviceHit(l));
 
 test("digest picks 3-5 real signals and copies their numbers exactly", () => {
   const d = buildDigestData(inputs);
@@ -41,11 +44,17 @@ test("digest renders HTML + text with disclaimer, links back, unsubscribe, and n
     assert.match(s, /Not financial advice/);
     assert.ok(s.includes("https://theotherdata.com/track"));
     assert.ok(s.includes("https://theotherdata.com/#/"));
-    assert.deepEqual(outsideDisclaimer(s), [], "buy/sell only inside disclaimers");
+    assert.deepEqual(outsideDisclaimer(s), [], "buy/sell advice only inside disclaimers");
   }
   assert.doesNotMatch(html, /<script/i);
   const c = renderConfirmEmail({ confirmUrl: "https://theotherdata.com/api/confirm?token=X" });
   assert.ok(c.html.includes("token=X") && c.text.includes("token=X"));
+  // The Reddit "why" line (and the same words in a quote) must be allowed in digest body copy.
+  const redditWhy = "Why it might matter: Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.";
+  assert.equal(adviceHit(redditWhy), null, redditWhy);
+  assert.equal(adviceHit('A source said "more ad space to sell."'), null);
+  assert.ok(adviceHit("The digest must not say you should sell the stock."));
+  assert.ok(adviceHit("sell TSLA"));
 });
 
 test("ISO week ids", () => {
