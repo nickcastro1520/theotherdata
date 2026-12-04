@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-03T17:50:10.975Z",
+ "generatedAt": "2026-12-04T19:44:37.302Z",
  "windowDays": 30,
  "indexDaysRead": 20,
  "count": 230,
- "unmappedFilings": 36,
+ "unmappedFilings": 37,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
