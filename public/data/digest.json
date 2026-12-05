@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W49",
  "weekOf": "Nov 30, 2026",
- "generatedAt": "2026-12-04T23:29:20.638Z",
- "dataUpdatedAt": "2026-12-04T23:21:49.526Z",
+ "generatedAt": "2026-12-05T08:23:38.581Z",
+ "dataUpdatedAt": "2026-12-05T08:05:35.470Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -38,8 +38,8 @@
    "company": "Reddit",
    "id": "reddit-curiosity",
    "signal": "Reddit curiosity",
-   "change": "+77% (166.25K → 293.49K)",
-   "pct": 76.5,
+   "change": "+80% (164.76K → 296.41K)",
+   "pct": 79.9,
    "direction": "up",
    "basis": "vs the 28 days before",
    "reading": "tailwind",
@@ -47,7 +47,7 @@
    "plain": "More people are looking up Reddit than in recent weeks.",
    "what": "How many people look up “Reddit” on Wikipedia each day.",
    "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
-   "dataThrough": "Dec 3, 2026",
+   "dataThrough": "Dec 4, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
@@ -64,8 +64,8 @@
    "company": "Palantir",
    "id": "dev-chatter",
    "signal": "Tech chatter about Palantir",
-   "change": "−49% (35 → 18)",
-   "pct": -48.6,
+   "change": "−51% (35 → 17)",
+   "pct": -51.4,
    "direction": "down",
    "basis": "vs the 4 weeks before",
    "reading": "headwind",
@@ -73,7 +73,7 @@
    "plain": "Tech chatter about Palantir has quieted.",
    "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
    "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
-   "dataThrough": "Dec 4, 2026",
+   "dataThrough": "Dec 5, 2026",
    "source": {
     "name": "Hacker News (Algolia search API)",
     "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
@@ -116,8 +116,8 @@
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
    "signal": "Instagram curiosity",
-   "change": "−41% (774.38K → 453.45K)",
-   "pct": -41.4,
+   "change": "−42% (774.25K → 449.12K)",
+   "pct": -42,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -125,7 +125,7 @@
    "plain": "Interest in Instagram is cooling off.",
    "what": "How many people look up “Instagram” on Wikipedia each day.",
    "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 3, 2026",
+   "dataThrough": "Dec 4, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
