@@ -1,12 +1,20 @@
 {
- "generatedAt": "2026-12-04T19:44:37.302Z",
+ "generatedAt": "2026-12-05T19:19:33.812Z",
  "windowDays": 30,
  "indexDaysRead": 20,
- "count": 230,
+ "count": 231,
  "unmappedFilings": 37,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
+  {
+   "ticker": "NVDA",
+   "company": "NVIDIA CORP",
+   "exchange": "Nasdaq",
+   "form": "NT 10-Q",
+   "filed": "2026-12-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+  },
   {
    "ticker": "PTIV",
    "company": "Pineapple Financial Inc.",
