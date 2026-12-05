@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W49",
  "weekOf": "Nov 30, 2026",
- "generatedAt": "2026-12-05T08:23:38.581Z",
- "dataUpdatedAt": "2026-12-05T08:05:35.470Z",
+ "generatedAt": "2026-12-05T17:28:03.332Z",
+ "dataUpdatedAt": "2026-12-05T17:19:18.785Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -60,38 +60,12 @@
    "url": "https://theotherdata.com/#/RDDT"
   },
   {
-   "ticker": "PLTR",
-   "company": "Palantir",
-   "id": "dev-chatter",
-   "signal": "Tech chatter about Palantir",
-   "change": "−51% (35 → 17)",
-   "pct": -51.4,
-   "direction": "down",
-   "basis": "vs the 4 weeks before",
-   "reading": "headwind",
-   "strength": "notable",
-   "plain": "Tech chatter about Palantir has quieted.",
-   "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
-   "dataThrough": "Dec 5, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-PLTR-dev-chatter"
-   },
-   "url": "https://theotherdata.com/#/PLTR"
-  },
-  {
    "ticker": "SHOP",
    "company": "Shopify",
    "id": "shopify-sdk",
    "signal": "Developers building Shopify apps",
-   "change": "+24% (3.21M → 3.99M)",
-   "pct": 24.5,
+   "change": "+24% (3.24M → 4.01M)",
+   "pct": 23.9,
    "direction": "up",
    "basis": "vs the 28 days before",
    "reading": "tailwind",
@@ -99,7 +73,7 @@
    "plain": "More developers are building on Shopify than a month ago.",
    "what": "Daily downloads of @shopify/shopify-api, Shopify's official JavaScript toolkit for building store apps.",
    "why": "Shopify grows when more merchants and app makers build on it.",
-   "dataThrough": "Dec 3, 2026",
+   "dataThrough": "Dec 4, 2026",
    "source": {
     "name": "npm download stats (api.npmjs.org)",
     "url": "https://www.npmjs.com/package/@shopify/shopify-api"
@@ -136,6 +110,32 @@
     "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
    },
    "url": "https://theotherdata.com/#/META"
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
+   "id": "ryzen-curiosity",
+   "signal": "Ryzen curiosity",
+   "change": "+41% (11,770 → 16,568)",
+   "pct": 40.8,
+   "direction": "up",
+   "basis": "vs the 28 days before",
+   "reading": "tailwind",
+   "strength": "notable",
+   "plain": "More people are looking up Ryzen chips.",
+   "what": "How many people look up “Ryzen” on Wikipedia each day.",
+   "why": "Ryzen is AMD's processor brand for PCs and laptops.",
+   "dataThrough": "Dec 4, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Ryzen"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-AMD-ryzen-curiosity"
+   },
+   "url": "https://theotherdata.com/#/AMD"
   }
  ],
  "story": {
