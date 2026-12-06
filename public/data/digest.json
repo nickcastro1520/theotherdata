@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W49",
  "weekOf": "Nov 30, 2026",
- "generatedAt": "2026-12-06T14:04:23.304Z",
- "dataUpdatedAt": "2026-12-06T13:44:34.627Z",
+ "generatedAt": "2026-12-06T22:58:22.993Z",
+ "dataUpdatedAt": "2026-12-06T22:50:08.514Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -62,26 +62,26 @@
   {
    "ticker": "SHOP",
    "company": "Shopify",
-   "id": "shopify-sdk",
-   "signal": "Developers building Shopify apps",
-   "change": "+24% (3.25M → 4.03M)",
-   "pct": 23.8,
+   "id": "dev-chatter",
+   "signal": "Developer chatter about Shopify",
+   "change": "+79% (28 → 50)",
+   "pct": 78.6,
    "direction": "up",
-   "basis": "vs the 28 days before",
+   "basis": "vs the 4 weeks before",
    "reading": "tailwind",
    "strength": "notable",
-   "plain": "More developers are building on Shopify than a month ago.",
-   "what": "Daily downloads of @shopify/shopify-api, Shopify's official JavaScript toolkit for building store apps.",
-   "why": "Shopify grows when more merchants and app makers build on it.",
-   "dataThrough": "Dec 5, 2026",
+   "plain": "Developers are talking about Shopify more than usual.",
+   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Developers talk about the platforms they build on.",
+   "dataThrough": "Dec 6, 2026",
    "source": {
-    "name": "npm download stats (api.npmjs.org)",
-    "url": "https://www.npmjs.com/package/@shopify/shopify-api"
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
    },
    "testStatus": {
-    "label": "Not tested yet",
-    "status": "untested",
-    "url": "https://theotherdata.com/scoreboard#s-SHOP-shopify-sdk"
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
    },
    "url": "https://theotherdata.com/#/SHOP"
   },
