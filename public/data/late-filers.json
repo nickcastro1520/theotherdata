@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-05T19:19:33.812Z",
+ "generatedAt": "2026-12-06T19:20:13.282Z",
  "windowDays": 30,
- "indexDaysRead": 20,
- "count": 231,
+ "indexDaysRead": 19,
+ "count": 230,
  "unmappedFilings": 37,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
@@ -1846,14 +1846,6 @@
    "form": "NT 10-Q",
    "filed": "2026-11-06",
    "link": "https://www.sec.gov/Archives/edgar/data/1804745/000162828026071315/0001628280-26-071315-index.htm"
-  },
-  {
-   "ticker": "BYND",
-   "company": "BEYOND MEAT, INC.",
-   "exchange": "Nasdaq",
-   "form": "NT 10-Q",
-   "filed": "2026-11-05",
-   "link": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000074/0001655210-26-000074-index.htm"
   }
  ]
 }
