@@ -1,9 +1,9 @@
 {
  "version": 1,
- "issueId": "2026-W49",
- "weekOf": "Nov 30, 2026",
- "generatedAt": "2026-12-06T22:58:22.993Z",
- "dataUpdatedAt": "2026-12-06T22:50:08.514Z",
+ "issueId": "2026-W50",
+ "weekOf": "Dec 7, 2026",
+ "generatedAt": "2026-12-07T09:00:02.703Z",
+ "dataUpdatedAt": "2026-12-07T08:38:26.542Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -38,8 +38,8 @@
    "company": "Reddit",
    "id": "reddit-curiosity",
    "signal": "Reddit curiosity",
-   "change": "+84% (163.83K → 301.35K)",
-   "pct": 83.9,
+   "change": "+88% (162.76K → 306.41K)",
+   "pct": 88.3,
    "direction": "up",
    "basis": "vs the 28 days before",
    "reading": "tailwind",
@@ -47,7 +47,7 @@
    "plain": "More people are looking up Reddit than in recent weeks.",
    "what": "How many people look up “Reddit” on Wikipedia each day.",
    "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
-   "dataThrough": "Dec 5, 2026",
+   "dataThrough": "Dec 6, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
@@ -62,26 +62,26 @@
   {
    "ticker": "SHOP",
    "company": "Shopify",
-   "id": "dev-chatter",
-   "signal": "Developer chatter about Shopify",
-   "change": "+79% (28 → 50)",
-   "pct": 78.6,
+   "id": "shopify-sdk",
+   "signal": "Developers building Shopify apps",
+   "change": "+24% (3.26M → 4.04M)",
+   "pct": 23.8,
    "direction": "up",
-   "basis": "vs the 4 weeks before",
+   "basis": "vs the 28 days before",
    "reading": "tailwind",
    "strength": "notable",
-   "plain": "Developers are talking about Shopify more than usual.",
-   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Developers talk about the platforms they build on.",
+   "plain": "More developers are building on Shopify than a month ago.",
+   "what": "Daily downloads of @shopify/shopify-api, Shopify's official JavaScript toolkit for building store apps.",
+   "why": "Shopify grows when more merchants and app makers build on it.",
    "dataThrough": "Dec 6, 2026",
    "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
+    "name": "npm download stats (api.npmjs.org)",
+    "url": "https://www.npmjs.com/package/@shopify/shopify-api"
    },
    "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
+    "label": "Not tested yet",
+    "status": "untested",
+    "url": "https://theotherdata.com/scoreboard#s-SHOP-shopify-sdk"
    },
    "url": "https://theotherdata.com/#/SHOP"
   },
@@ -90,7 +90,7 @@
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
    "signal": "Instagram curiosity",
-   "change": "−42% (773.32K → 447K)",
+   "change": "−42% (771.41K → 445.74K)",
    "pct": -42.2,
    "direction": "down",
    "basis": "vs the 28 days before",
@@ -99,7 +99,7 @@
    "plain": "Interest in Instagram is cooling off.",
    "what": "How many people look up “Instagram” on Wikipedia each day.",
    "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 5, 2026",
+   "dataThrough": "Dec 6, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
@@ -116,8 +116,8 @@
    "company": "AMD",
    "id": "ryzen-curiosity",
    "signal": "Ryzen curiosity",
-   "change": "+41% (11,787 → 16,618)",
-   "pct": 41,
+   "change": "+40% (11,853 → 16,614)",
+   "pct": 40.2,
    "direction": "up",
    "basis": "vs the 28 days before",
    "reading": "tailwind",
@@ -125,7 +125,7 @@
    "plain": "More people are looking up Ryzen chips.",
    "what": "How many people look up “Ryzen” on Wikipedia each day.",
    "why": "Ryzen is AMD's processor brand for PCs and laptops.",
-   "dataThrough": "Dec 5, 2026",
+   "dataThrough": "Dec 6, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Ryzen"
