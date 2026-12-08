@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-08T00:33:58.841Z",
+ "generatedAt": "2026-12-08T22:26:45.571Z",
  "windowDays": 30,
  "indexDaysRead": 18,
- "count": 229,
- "unmappedFilings": 36,
+ "count": 230,
+ "unmappedFilings": 35,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
@@ -584,12 +584,12 @@
    "link": "https://www.sec.gov/Archives/edgar/data/867038/000101738626000163/0001017386-26-000163-index.htm"
   },
   {
-   "ticker": "SPST",
-   "company": "Superstar Platforms Inc.",
+   "ticker": "SUIC",
+   "company": "SUIC Worldwide Holdings Ltd.",
    "exchange": "OTC",
    "form": "NT 10-Q",
    "filed": "2026-11-17",
-   "link": "https://www.sec.gov/Archives/edgar/data/1192323/000149315226052660/0001493152-26-052660-index.htm"
+   "link": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007087/0001477932-26-007087-index.htm"
   },
   {
    "ticker": "TOMZ",
@@ -712,6 +712,14 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1893219/000121390026120621/0001213900-26-120621-index.htm"
   },
   {
+   "ticker": "ACBM",
+   "company": "ACRO BIOMEDICAL CO., LTD.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-11-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/1622996/000164033426001824/0001640334-26-001824-index.htm"
+  },
+  {
    "ticker": "ACUT",
    "company": "Accustem Sciences Inc.",
    "exchange": "OTC",
@@ -729,7 +737,7 @@
   },
   {
    "ticker": "AGXI",
-   "company": "Athena Technology Acquisition Corp. II",
+   "company": "ACE GREEN HOLDINGS, INC.",
    "exchange": "Nasdaq",
    "form": "NT 10-Q",
    "filed": "2026-11-16",
