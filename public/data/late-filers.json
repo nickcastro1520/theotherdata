@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-06T19:20:13.282Z",
+ "generatedAt": "2026-12-08T00:33:58.841Z",
  "windowDays": 30,
- "indexDaysRead": 19,
- "count": 230,
- "unmappedFilings": 37,
+ "indexDaysRead": 18,
+ "count": 229,
+ "unmappedFilings": 36,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
@@ -1838,14 +1838,6 @@
    "form": "NT 10-Q",
    "filed": "2026-11-09",
    "link": "https://www.sec.gov/Archives/edgar/data/1569994/000143774926035870/0001437749-26-035870-index.htm"
-  },
-  {
-   "ticker": "DRVN",
-   "company": "Driven Brands Holdings Inc.",
-   "exchange": "Nasdaq",
-   "form": "NT 10-Q",
-   "filed": "2026-11-06",
-   "link": "https://www.sec.gov/Archives/edgar/data/1804745/000162828026071315/0001628280-26-071315-index.htm"
   }
  ]
 }
