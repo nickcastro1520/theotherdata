@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W50",
  "weekOf": "Dec 7, 2026",
- "generatedAt": "2026-12-08T02:33:08.986Z",
- "dataUpdatedAt": "2026-12-08T02:21:21.224Z",
+ "generatedAt": "2026-12-08T16:02:02.016Z",
+ "dataUpdatedAt": "2026-12-08T15:42:47.370Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -38,8 +38,8 @@
    "company": "Reddit",
    "id": "reddit-curiosity",
    "signal": "Reddit curiosity",
-   "change": "+88% (162.76K → 306.41K)",
-   "pct": 88.3,
+   "change": "+91% (161.94K → 309.41K)",
+   "pct": 91.1,
    "direction": "up",
    "basis": "vs the 28 days before",
    "reading": "tailwind",
@@ -47,7 +47,7 @@
    "plain": "More people are looking up Reddit than in recent weeks.",
    "what": "How many people look up “Reddit” on Wikipedia each day.",
    "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
-   "dataThrough": "Dec 6, 2026",
+   "dataThrough": "Dec 7, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
@@ -60,38 +60,12 @@
    "url": "https://theotherdata.com/#/RDDT"
   },
   {
-   "ticker": "PLTR",
-   "company": "Palantir",
-   "id": "dev-chatter",
-   "signal": "Tech chatter about Palantir",
-   "change": "−46% (26 → 14)",
-   "pct": -46.2,
-   "direction": "down",
-   "basis": "vs the 4 weeks before",
-   "reading": "headwind",
-   "strength": "notable",
-   "plain": "Tech chatter about Palantir has quieted.",
-   "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
-   "dataThrough": "Dec 8, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-PLTR-dev-chatter"
-   },
-   "url": "https://theotherdata.com/#/PLTR"
-  },
-  {
    "ticker": "META",
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
    "signal": "Instagram curiosity",
-   "change": "−42% (771.41K → 445.74K)",
-   "pct": -42.2,
+   "change": "−42% (758.61K → 442.68K)",
+   "pct": -41.6,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -99,7 +73,7 @@
    "plain": "Interest in Instagram is cooling off.",
    "what": "How many people look up “Instagram” on Wikipedia each day.",
    "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 6, 2026",
+   "dataThrough": "Dec 7, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
@@ -116,8 +90,8 @@
    "company": "AMD",
    "id": "ryzen-curiosity",
    "signal": "Ryzen curiosity",
-   "change": "+40% (11,853 → 16,614)",
-   "pct": 40.2,
+   "change": "+37% (12,022 → 16,502)",
+   "pct": 37.3,
    "direction": "up",
    "basis": "vs the 28 days before",
    "reading": "tailwind",
@@ -125,7 +99,7 @@
    "plain": "More people are looking up Ryzen chips.",
    "what": "How many people look up “Ryzen” on Wikipedia each day.",
    "why": "Ryzen is AMD's processor brand for PCs and laptops.",
-   "dataThrough": "Dec 6, 2026",
+   "dataThrough": "Dec 7, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Ryzen"
@@ -136,6 +110,32 @@
     "url": "https://theotherdata.com/scoreboard#s-AMD-ryzen-curiosity"
    },
    "url": "https://theotherdata.com/#/AMD"
+  },
+  {
+   "ticker": "WMT",
+   "company": "Walmart",
+   "id": "egg-prices",
+   "signal": "Egg prices",
+   "change": "−35% ($3.54/dozen → $2.29/dozen)",
+   "pct": -35.3,
+   "direction": "down",
+   "basis": "vs the same period last year",
+   "reading": "headwind",
+   "strength": "notable",
+   "plain": "Grocery staples are cheaper than a year ago, easing the pressure to trade down.",
+   "what": "What a dozen eggs costs at the store on average, from the Bureau of Labor Statistics.",
+   "why": "When grocery bills jump, shoppers have historically traded down to discount grocers, and Walmart is the biggest one.",
+   "dataThrough": "Oct 2026",
+   "source": {
+    "name": "FRED, Federal Reserve Bank of St. Louis",
+    "url": "https://fred.stlouisfed.org/series/APU0000708111"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-WMT-egg-prices"
+   },
+   "url": "https://theotherdata.com/#/WMT"
   }
  ],
  "story": {
