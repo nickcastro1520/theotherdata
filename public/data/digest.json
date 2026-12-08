@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W50",
  "weekOf": "Dec 7, 2026",
- "generatedAt": "2026-12-07T09:00:02.703Z",
- "dataUpdatedAt": "2026-12-07T08:38:26.542Z",
+ "generatedAt": "2026-12-08T02:33:08.986Z",
+ "dataUpdatedAt": "2026-12-08T02:21:21.224Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -60,30 +60,30 @@
    "url": "https://theotherdata.com/#/RDDT"
   },
   {
-   "ticker": "SHOP",
-   "company": "Shopify",
-   "id": "shopify-sdk",
-   "signal": "Developers building Shopify apps",
-   "change": "+24% (3.26M → 4.04M)",
-   "pct": 23.8,
-   "direction": "up",
-   "basis": "vs the 28 days before",
-   "reading": "tailwind",
+   "ticker": "PLTR",
+   "company": "Palantir",
+   "id": "dev-chatter",
+   "signal": "Tech chatter about Palantir",
+   "change": "−46% (26 → 14)",
+   "pct": -46.2,
+   "direction": "down",
+   "basis": "vs the 4 weeks before",
+   "reading": "headwind",
    "strength": "notable",
-   "plain": "More developers are building on Shopify than a month ago.",
-   "what": "Daily downloads of @shopify/shopify-api, Shopify's official JavaScript toolkit for building store apps.",
-   "why": "Shopify grows when more merchants and app makers build on it.",
-   "dataThrough": "Dec 6, 2026",
+   "plain": "Tech chatter about Palantir has quieted.",
+   "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
+   "dataThrough": "Dec 8, 2026",
    "source": {
-    "name": "npm download stats (api.npmjs.org)",
-    "url": "https://www.npmjs.com/package/@shopify/shopify-api"
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
    },
    "testStatus": {
-    "label": "Not tested yet",
-    "status": "untested",
-    "url": "https://theotherdata.com/scoreboard#s-SHOP-shopify-sdk"
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-PLTR-dev-chatter"
    },
-   "url": "https://theotherdata.com/#/SHOP"
+   "url": "https://theotherdata.com/#/PLTR"
   },
   {
    "ticker": "META",
