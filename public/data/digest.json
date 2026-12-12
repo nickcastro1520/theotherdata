@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W50",
  "weekOf": "Dec 7, 2026",
- "generatedAt": "2026-12-12T01:50:53.862Z",
- "dataUpdatedAt": "2026-12-12T01:40:30.308Z",
+ "generatedAt": "2026-12-12T20:06:24.679Z",
+ "dataUpdatedAt": "2026-12-12T19:52:35.945Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -38,8 +38,8 @@
    "company": "Reddit",
    "id": "reddit-curiosity",
    "signal": "Reddit curiosity",
-   "change": "+102% (161.41K → 326.65K)",
-   "pct": 102.4,
+   "change": "+100% (164.81K → 329.63K)",
+   "pct": 100,
    "direction": "up",
    "basis": "vs the 28 days before",
    "reading": "tailwind",
@@ -47,7 +47,7 @@
    "plain": "More people are looking up Reddit than in recent weeks.",
    "what": "How many people look up “Reddit” on Wikipedia each day.",
    "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
-   "dataThrough": "Dec 10, 2026",
+   "dataThrough": "Dec 11, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
@@ -60,38 +60,12 @@
    "url": "https://theotherdata.com/#/RDDT"
   },
   {
-   "ticker": "NVDA",
-   "company": "Nvidia",
-   "id": "dev-chatter",
-   "signal": "Developer chatter about Nvidia",
-   "change": "+80% (325 → 585)",
-   "pct": 80,
-   "direction": "up",
-   "basis": "vs the 4 weeks before",
-   "reading": "tailwind",
-   "strength": "notable",
-   "plain": "Engineers are talking about Nvidia more than usual.",
-   "what": "How often “nvidia” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Engineers talk about the chips they want and can't get.",
-   "dataThrough": "Dec 12, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=nvidia&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-NVDA-dev-chatter"
-   },
-   "url": "https://theotherdata.com/#/NVDA"
-  },
-  {
    "ticker": "SHOP",
    "company": "Shopify",
    "id": "dev-chatter",
    "signal": "Developer chatter about Shopify",
-   "change": "+49% (35 → 52)",
-   "pct": 48.6,
+   "change": "+95% (21 → 41)",
+   "pct": 95.2,
    "direction": "up",
    "basis": "vs the 4 weeks before",
    "reading": "tailwind",
@@ -112,12 +86,38 @@
    "url": "https://theotherdata.com/#/SHOP"
   },
   {
+   "ticker": "NVDA",
+   "company": "Nvidia",
+   "id": "dev-chatter",
+   "signal": "Developer chatter about Nvidia",
+   "change": "+66% (342 → 568)",
+   "pct": 66.1,
+   "direction": "up",
+   "basis": "vs the 4 weeks before",
+   "reading": "tailwind",
+   "strength": "notable",
+   "plain": "Engineers are talking about Nvidia more than usual.",
+   "what": "How often “nvidia” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Engineers talk about the chips they want and can't get.",
+   "dataThrough": "Dec 12, 2026",
+   "source": {
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=nvidia&type=story"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-NVDA-dev-chatter"
+   },
+   "url": "https://theotherdata.com/#/NVDA"
+  },
+  {
    "ticker": "PLTR",
    "company": "Palantir",
    "id": "dev-chatter",
    "signal": "Tech chatter about Palantir",
-   "change": "−48% (25 → 13)",
-   "pct": -48,
+   "change": "−58% (26 → 11)",
+   "pct": -57.7,
    "direction": "down",
    "basis": "vs the 4 weeks before",
    "reading": "headwind",
