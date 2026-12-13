@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W50",
  "weekOf": "Dec 7, 2026",
- "generatedAt": "2026-12-12T20:06:24.679Z",
- "dataUpdatedAt": "2026-12-12T19:52:35.945Z",
+ "generatedAt": "2026-12-13T09:02:35.517Z",
+ "dataUpdatedAt": "2026-12-13T08:45:17.911Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -38,8 +38,8 @@
    "company": "Reddit",
    "id": "reddit-curiosity",
    "signal": "Reddit curiosity",
-   "change": "+100% (164.81K → 329.63K)",
-   "pct": 100,
+   "change": "+66% (188K → 312.73K)",
+   "pct": 66.3,
    "direction": "up",
    "basis": "vs the 28 days before",
    "reading": "tailwind",
@@ -47,7 +47,7 @@
    "plain": "More people are looking up Reddit than in recent weeks.",
    "what": "How many people look up “Reddit” on Wikipedia each day.",
    "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
-   "dataThrough": "Dec 11, 2026",
+   "dataThrough": "Dec 12, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
@@ -60,38 +60,12 @@
    "url": "https://theotherdata.com/#/RDDT"
   },
   {
-   "ticker": "SHOP",
-   "company": "Shopify",
-   "id": "dev-chatter",
-   "signal": "Developer chatter about Shopify",
-   "change": "+95% (21 → 41)",
-   "pct": 95.2,
-   "direction": "up",
-   "basis": "vs the 4 weeks before",
-   "reading": "tailwind",
-   "strength": "notable",
-   "plain": "Developers are talking about Shopify more than usual.",
-   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Developers talk about the platforms they build on.",
-   "dataThrough": "Dec 12, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
-   },
-   "url": "https://theotherdata.com/#/SHOP"
-  },
-  {
    "ticker": "NVDA",
    "company": "Nvidia",
    "id": "dev-chatter",
    "signal": "Developer chatter about Nvidia",
-   "change": "+66% (342 → 568)",
-   "pct": 66.1,
+   "change": "+61% (350 → 562)",
+   "pct": 60.6,
    "direction": "up",
    "basis": "vs the 4 weeks before",
    "reading": "tailwind",
@@ -99,7 +73,7 @@
    "plain": "Engineers are talking about Nvidia more than usual.",
    "what": "How often “nvidia” shows up in stories posted to Hacker News, the news board many software engineers read.",
    "why": "Engineers talk about the chips they want and can't get.",
-   "dataThrough": "Dec 12, 2026",
+   "dataThrough": "Dec 13, 2026",
    "source": {
     "name": "Hacker News (Algolia search API)",
     "url": "https://hn.algolia.com/?dateRange=pastMonth&query=nvidia&type=story"
@@ -112,30 +86,56 @@
    "url": "https://theotherdata.com/#/NVDA"
   },
   {
-   "ticker": "PLTR",
-   "company": "Palantir",
-   "id": "dev-chatter",
-   "signal": "Tech chatter about Palantir",
-   "change": "−58% (26 → 11)",
-   "pct": -57.7,
+   "ticker": "META",
+   "company": "Meta Platforms",
+   "id": "instagram-curiosity",
+   "signal": "Instagram curiosity",
+   "change": "−41% (729.73K → 431.17K)",
+   "pct": -40.9,
    "direction": "down",
-   "basis": "vs the 4 weeks before",
+   "basis": "vs the 28 days before",
    "reading": "headwind",
    "strength": "notable",
-   "plain": "Tech chatter about Palantir has quieted.",
-   "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
+   "plain": "Interest in Instagram is cooling off.",
+   "what": "How many people look up “Instagram” on Wikipedia each day.",
+   "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
    "dataThrough": "Dec 12, 2026",
    "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
    },
    "testStatus": {
     "label": "Tested: no predictive power found",
     "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-PLTR-dev-chatter"
+    "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
    },
-   "url": "https://theotherdata.com/#/PLTR"
+   "url": "https://theotherdata.com/#/META"
+  },
+  {
+   "ticker": "GOOGL",
+   "company": "Alphabet (Google)",
+   "id": "gemini-curiosity",
+   "signal": "Gemini curiosity",
+   "change": "−34% (84,773 → 55,623)",
+   "pct": -34.4,
+   "direction": "down",
+   "basis": "vs the 28 days before",
+   "reading": "headwind",
+   "strength": "notable",
+   "plain": "Curiosity about Gemini is fading versus recent weeks.",
+   "what": "How many people look up “Google Gemini” on Wikipedia each day.",
+   "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
+   "dataThrough": "Dec 12, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-GOOGL-gemini-curiosity"
+   },
+   "url": "https://theotherdata.com/#/GOOGL"
   }
  ],
  "story": {
