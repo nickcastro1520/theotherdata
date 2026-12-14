@@ -1,10 +1,10 @@
 {
  "version": 1,
- "issueId": "2026-W50",
- "weekOf": "Dec 7, 2026",
- "generatedAt": "2026-12-13T09:02:35.517Z",
- "dataUpdatedAt": "2026-12-13T08:45:17.911Z",
- "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Reddit curiosity",
+ "issueId": "2026-W51",
+ "weekOf": "Dec 14, 2026",
+ "generatedAt": "2026-12-14T04:04:49.463Z",
+ "dataUpdatedAt": "2026-12-14T03:52:35.279Z",
+ "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Developer chatter about Nvidia",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
@@ -34,38 +34,12 @@
    "url": "https://theotherdata.com/#/NVO"
   },
   {
-   "ticker": "RDDT",
-   "company": "Reddit",
-   "id": "reddit-curiosity",
-   "signal": "Reddit curiosity",
-   "change": "+66% (188K → 312.73K)",
-   "pct": 66.3,
-   "direction": "up",
-   "basis": "vs the 28 days before",
-   "reading": "tailwind",
-   "strength": "notable",
-   "plain": "More people are looking up Reddit than in recent weeks.",
-   "what": "How many people look up “Reddit” on Wikipedia each day.",
-   "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
-   "dataThrough": "Dec 12, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-RDDT-reddit-curiosity"
-   },
-   "url": "https://theotherdata.com/#/RDDT"
-  },
-  {
    "ticker": "NVDA",
    "company": "Nvidia",
    "id": "dev-chatter",
    "signal": "Developer chatter about Nvidia",
-   "change": "+61% (350 → 562)",
-   "pct": 60.6,
+   "change": "+51% (364 → 548)",
+   "pct": 50.5,
    "direction": "up",
    "basis": "vs the 4 weeks before",
    "reading": "tailwind",
@@ -73,7 +47,7 @@
    "plain": "Engineers are talking about Nvidia more than usual.",
    "what": "How often “nvidia” shows up in stories posted to Hacker News, the news board many software engineers read.",
    "why": "Engineers talk about the chips they want and can't get.",
-   "dataThrough": "Dec 13, 2026",
+   "dataThrough": "Dec 14, 2026",
    "source": {
     "name": "Hacker News (Algolia search API)",
     "url": "https://hn.algolia.com/?dateRange=pastMonth&query=nvidia&type=story"
@@ -86,12 +60,38 @@
    "url": "https://theotherdata.com/#/NVDA"
   },
   {
+   "ticker": "RDDT",
+   "company": "Reddit",
+   "id": "reddit-curiosity",
+   "signal": "Reddit curiosity",
+   "change": "+49% (203.25K → 303.31K)",
+   "pct": 49.2,
+   "direction": "up",
+   "basis": "vs the 28 days before",
+   "reading": "tailwind",
+   "strength": "notable",
+   "plain": "More people are looking up Reddit than in recent weeks.",
+   "what": "How many people look up “Reddit” on Wikipedia each day.",
+   "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
+   "dataThrough": "Dec 13, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-RDDT-reddit-curiosity"
+   },
+   "url": "https://theotherdata.com/#/RDDT"
+  },
+  {
    "ticker": "META",
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
    "signal": "Instagram curiosity",
-   "change": "−41% (729.73K → 431.17K)",
-   "pct": -40.9,
+   "change": "−41% (720.77K → 428.81K)",
+   "pct": -40.5,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -99,7 +99,7 @@
    "plain": "Interest in Instagram is cooling off.",
    "what": "How many people look up “Instagram” on Wikipedia each day.",
    "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 12, 2026",
+   "dataThrough": "Dec 13, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
@@ -116,8 +116,8 @@
    "company": "Alphabet (Google)",
    "id": "gemini-curiosity",
    "signal": "Gemini curiosity",
-   "change": "−34% (84,773 → 55,623)",
-   "pct": -34.4,
+   "change": "−35% (84,811 → 55,259)",
+   "pct": -34.8,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -125,7 +125,7 @@
    "plain": "Curiosity about Gemini is fading versus recent weeks.",
    "what": "How many people look up “Google Gemini” on Wikipedia each day.",
    "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 12, 2026",
+   "dataThrough": "Dec 13, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
