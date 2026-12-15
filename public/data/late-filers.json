@@ -1,12 +1,84 @@
 {
- "generatedAt": "2026-12-14T02:30:42.414Z",
+ "generatedAt": "2026-12-15T08:42:54.768Z",
  "windowDays": 30,
- "indexDaysRead": 14,
- "count": 197,
- "unmappedFilings": 30,
+ "indexDaysRead": 20,
+ "count": 207,
+ "unmappedFilings": 29,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
+  {
+   "ticker": "NAPD",
+   "company": "NAPC Defense, Inc.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-14",
+   "link": "https://www.sec.gov/Archives/edgar/data/1703625/000119983526000434/0001199835-26-000434-index.htm"
+  },
+  {
+   "ticker": "NTCS",
+   "company": "Natics Corp.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-14",
+   "link": "https://www.sec.gov/Archives/edgar/data/1933359/000168316826009483/0001683168-26-009483-index.htm"
+  },
+  {
+   "ticker": "PLCEQ",
+   "company": "Childrens Place, Inc.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-14",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041859/000110465926136968/0001104659-26-136968-index.htm"
+  },
+  {
+   "ticker": "RPDL",
+   "company": "Rapid Line Inc.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-14",
+   "link": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009498/0001683168-26-009498-index.htm"
+  },
+  {
+   "ticker": "CRMTQ",
+   "company": "AMERICAS CARMART INC",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-11",
+   "link": "https://www.sec.gov/Archives/edgar/data/799850/000162828026078555/0001628280-26-078555-index.htm"
+  },
+  {
+   "ticker": "MGNC",
+   "company": "Mag Magna Corp",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-11",
+   "link": "https://www.sec.gov/Archives/edgar/data/1949864/000168316826009457/0001683168-26-009457-index.htm"
+  },
+  {
+   "ticker": "OPTT",
+   "company": "Ocean Power Technologies, Inc.",
+   "exchange": "NYSE",
+   "form": "NT 10-Q",
+   "filed": "2026-12-11",
+   "link": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226056492/0001493152-26-056492-index.htm"
+  },
+  {
+   "ticker": "HUCK",
+   "company": "Huckleberry.ai, Inc.",
+   "exchange": "Nasdaq",
+   "form": "NT 10-Q",
+   "filed": "2026-12-10",
+   "link": "https://www.sec.gov/Archives/edgar/data/1505952/000162828026078393/0001628280-26-078393-index.htm"
+  },
+  {
+   "ticker": "BIOM",
+   "company": "BIOMOLECULAR LIFE HOLDINGS, INC.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-07",
+   "link": "https://www.sec.gov/Archives/edgar/data/1091326/000149315226055488/0001493152-26-055488-index.htm"
+  },
   {
    "ticker": "NVDA",
    "company": "NVIDIA CORP",
@@ -185,7 +257,7 @@
   },
   {
    "ticker": "BTAIQ",
-   "company": "BioXcel Therapeutics, Inc.",
+   "company": "BX Liquidation, Inc.",
    "exchange": "OTC",
    "form": "NT 10-Q",
    "filed": "2026-11-17",
@@ -194,7 +266,7 @@
   {
    "ticker": "BURU",
    "company": "Nuburu, Inc.",
-   "exchange": "NYSE",
+   "exchange": "OTC",
    "form": "NT 10-Q",
    "filed": "2026-11-17",
    "link": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526464002/0001193125-26-464002-index.htm"
@@ -1158,6 +1230,14 @@
    "form": "NT 10-Q",
    "filed": "2026-11-16",
    "link": "https://www.sec.gov/Archives/edgar/data/1009919/000168316826008823/0001683168-26-008823-index.htm"
+  },
+  {
+   "ticker": "IXAQF",
+   "company": "IX Acquisition Corp.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-11-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/1852019/000110465926128265/0001104659-26-128265-index.htm"
   },
   {
    "ticker": "KSEZ",
