@@ -2,9 +2,9 @@
  "version": 1,
  "issueId": "2026-W51",
  "weekOf": "Dec 14, 2026",
- "generatedAt": "2026-12-16T09:32:48.125Z",
- "dataUpdatedAt": "2026-12-16T09:14:31.426Z",
- "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Developer chatter about Shopify",
+ "generatedAt": "2026-12-16T21:25:46.831Z",
+ "dataUpdatedAt": "2026-12-16T21:15:34.704Z",
+ "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Instagram curiosity",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
@@ -32,32 +32,6 @@
     "url": "https://theotherdata.com/scoreboard#s-NVO-semaglutide-reports"
    },
    "url": "https://theotherdata.com/#/NVO"
-  },
-  {
-   "ticker": "SHOP",
-   "company": "Shopify",
-   "id": "dev-chatter",
-   "signal": "Developer chatter about Shopify",
-   "change": "+56% (27 → 42)",
-   "pct": 55.6,
-   "direction": "up",
-   "basis": "vs the 4 weeks before",
-   "reading": "tailwind",
-   "strength": "notable",
-   "plain": "Developers are talking about Shopify more than usual.",
-   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Developers talk about the platforms they build on.",
-   "dataThrough": "Dec 16, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
-   },
-   "url": "https://theotherdata.com/#/SHOP"
   },
   {
    "ticker": "META",
@@ -114,28 +88,54 @@
   {
    "ticker": "MSFT",
    "company": "Microsoft",
-   "id": "copilot-chatter",
-   "signal": "Developer chatter about Copilot",
-   "change": "−30% (50 → 35)",
-   "pct": -30,
+   "id": "copilot-curiosity",
+   "signal": "Copilot curiosity",
+   "change": "−30% (32,946 → 23,081)",
+   "pct": -29.9,
    "direction": "down",
-   "basis": "vs the 4 weeks before",
+   "basis": "vs the 28 days before",
    "reading": "headwind",
-   "strength": "mild",
-   "plain": "Developer chatter about Copilot has slowed.",
-   "what": "How often “copilot” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "GitHub Copilot, owned by Microsoft, is one of the most-used AI coding tools.",
-   "dataThrough": "Dec 16, 2026",
+   "strength": "notable",
+   "plain": "Curiosity about Copilot is fading versus recent weeks.",
+   "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
+   "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
+   "dataThrough": "Dec 15, 2026",
    "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=copilot&type=story"
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
    },
    "testStatus": {
     "label": "Tested: no predictive power found",
     "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-chatter"
+    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-curiosity"
    },
    "url": "https://theotherdata.com/#/MSFT"
+  },
+  {
+   "ticker": "RDDT",
+   "company": "Reddit",
+   "id": "reddit-curiosity",
+   "signal": "Reddit curiosity",
+   "change": "+29% (225.99K → 292.03K)",
+   "pct": 29.2,
+   "direction": "up",
+   "basis": "vs the 28 days before",
+   "reading": "tailwind",
+   "strength": "notable",
+   "plain": "More people are looking up Reddit than in recent weeks.",
+   "what": "How many people look up “Reddit” on Wikipedia each day.",
+   "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
+   "dataThrough": "Dec 15, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-RDDT-reddit-curiosity"
+   },
+   "url": "https://theotherdata.com/#/RDDT"
   }
  ],
  "story": {
