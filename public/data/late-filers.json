@@ -1,12 +1,92 @@
 {
- "generatedAt": "2026-12-15T08:42:54.768Z",
+ "generatedAt": "2026-12-16T05:03:22.252Z",
  "windowDays": 30,
- "indexDaysRead": 20,
- "count": 207,
- "unmappedFilings": 29,
+ "indexDaysRead": 21,
+ "count": 217,
+ "unmappedFilings": 32,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
+  {
+   "ticker": "CLEV",
+   "company": "Concrete Leveling Systems Inc",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1414382/000147793226007564/0001477932-26-007564-index.htm"
+  },
+  {
+   "ticker": "GAFC",
+   "company": "Guru App Factory Corp",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1989788/000168316826009546/0001683168-26-009546-index.htm"
+  },
+  {
+   "ticker": "GPOX",
+   "company": "GPO Plus, Inc.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001924/0001640334-26-001924-index.htm"
+  },
+  {
+   "ticker": "HFUS",
+   "company": "Hartford Creative Group, Inc.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1482554/000149315226056798/0001493152-26-056798-index.htm"
+  },
+  {
+   "ticker": "MSS",
+   "company": "Maison Solutions Inc.",
+   "exchange": "Nasdaq",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026129690/0001213900-26-129690-index.htm"
+  },
+  {
+   "ticker": "QGAI",
+   "company": "Quantum Genesis AI Corp.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1663038/000147793226007552/0001477932-26-007552-index.htm"
+  },
+  {
+   "ticker": "SRCO",
+   "company": "SPARTA COMMERCIAL SERVICES, INC.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/318299/000149315226056877/0001493152-26-056877-index.htm"
+  },
+  {
+   "ticker": "SSGC",
+   "company": "SafeSpace Global Corp",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1584693/000149315226056855/0001493152-26-056855-index.htm"
+  },
+  {
+   "ticker": "VSBC",
+   "company": "VITASPRING BIOMEDICAL CO. LTD.",
+   "exchange": "OTC",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1697884/000164033426001920/0001640334-26-001920-index.htm"
+  },
+  {
+   "ticker": "YYAI",
+   "company": "AIRWA INC.",
+   "exchange": "Nasdaq",
+   "form": "NT 10-Q",
+   "filed": "2026-12-15",
+   "link": "https://www.sec.gov/Archives/edgar/data/1674440/000149315226056905/0001493152-26-056905-index.htm"
+  },
   {
    "ticker": "NAPD",
    "company": "NAPC Defense, Inc.",
