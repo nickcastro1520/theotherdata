@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W51",
  "weekOf": "Dec 14, 2026",
- "generatedAt": "2026-12-15T20:03:30.322Z",
- "dataUpdatedAt": "2026-12-15T19:40:44.010Z",
+ "generatedAt": "2026-12-16T09:32:48.125Z",
+ "dataUpdatedAt": "2026-12-16T09:14:31.426Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Developer chatter about Shopify",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -38,8 +38,8 @@
    "company": "Shopify",
    "id": "dev-chatter",
    "signal": "Developer chatter about Shopify",
-   "change": "+65% (26 → 43)",
-   "pct": 65.4,
+   "change": "+56% (27 → 42)",
+   "pct": 55.6,
    "direction": "up",
    "basis": "vs the 4 weeks before",
    "reading": "tailwind",
@@ -47,7 +47,7 @@
    "plain": "Developers are talking about Shopify more than usual.",
    "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
    "why": "Developers talk about the platforms they build on.",
-   "dataThrough": "Dec 15, 2026",
+   "dataThrough": "Dec 16, 2026",
    "source": {
     "name": "Hacker News (Algolia search API)",
     "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
@@ -60,38 +60,12 @@
    "url": "https://theotherdata.com/#/SHOP"
   },
   {
-   "ticker": "RDDT",
-   "company": "Reddit",
-   "id": "reddit-curiosity",
-   "signal": "Reddit curiosity",
-   "change": "+39% (214.35K → 297.96K)",
-   "pct": 39,
-   "direction": "up",
-   "basis": "vs the 28 days before",
-   "reading": "tailwind",
-   "strength": "notable",
-   "plain": "More people are looking up Reddit than in recent weeks.",
-   "what": "How many people look up “Reddit” on Wikipedia each day.",
-   "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
-   "dataThrough": "Dec 14, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-RDDT-reddit-curiosity"
-   },
-   "url": "https://theotherdata.com/#/RDDT"
-  },
-  {
    "ticker": "META",
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
    "signal": "Instagram curiosity",
-   "change": "−39% (701.97K → 430.33K)",
-   "pct": -38.7,
+   "change": "−37% (678.07K → 429.47K)",
+   "pct": -36.7,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -99,7 +73,7 @@
    "plain": "Interest in Instagram is cooling off.",
    "what": "How many people look up “Instagram” on Wikipedia each day.",
    "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 14, 2026",
+   "dataThrough": "Dec 15, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
@@ -116,8 +90,8 @@
    "company": "Alphabet (Google)",
    "id": "gemini-curiosity",
    "signal": "Gemini curiosity",
-   "change": "−34% (83,716 → 55,265)",
-   "pct": -34,
+   "change": "−33% (81,405 → 54,850)",
+   "pct": -32.6,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -125,7 +99,7 @@
    "plain": "Curiosity about Gemini is fading versus recent weeks.",
    "what": "How many people look up “Google Gemini” on Wikipedia each day.",
    "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 14, 2026",
+   "dataThrough": "Dec 15, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
@@ -136,6 +110,32 @@
     "url": "https://theotherdata.com/scoreboard#s-GOOGL-gemini-curiosity"
    },
    "url": "https://theotherdata.com/#/GOOGL"
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "id": "copilot-chatter",
+   "signal": "Developer chatter about Copilot",
+   "change": "−30% (50 → 35)",
+   "pct": -30,
+   "direction": "down",
+   "basis": "vs the 4 weeks before",
+   "reading": "headwind",
+   "strength": "mild",
+   "plain": "Developer chatter about Copilot has slowed.",
+   "what": "How often “copilot” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "GitHub Copilot, owned by Microsoft, is one of the most-used AI coding tools.",
+   "dataThrough": "Dec 16, 2026",
+   "source": {
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=copilot&type=story"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-chatter"
+   },
+   "url": "https://theotherdata.com/#/MSFT"
   }
  ],
  "story": {
