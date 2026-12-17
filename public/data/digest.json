@@ -2,9 +2,9 @@
  "version": 1,
  "issueId": "2026-W51",
  "weekOf": "Dec 14, 2026",
- "generatedAt": "2026-12-16T21:25:46.831Z",
- "dataUpdatedAt": "2026-12-16T21:15:34.704Z",
- "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Instagram curiosity",
+ "generatedAt": "2026-12-17T06:18:26.018Z",
+ "dataUpdatedAt": "2026-12-17T06:12:18.638Z",
+ "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Tech chatter about Palantir",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
@@ -34,12 +34,64 @@
    "url": "https://theotherdata.com/#/NVO"
   },
   {
+   "ticker": "PLTR",
+   "company": "Palantir",
+   "id": "dev-chatter",
+   "signal": "Tech chatter about Palantir",
+   "change": "−48% (21 → 11)",
+   "pct": -47.6,
+   "direction": "down",
+   "basis": "vs the 4 weeks before",
+   "reading": "headwind",
+   "strength": "notable",
+   "plain": "Tech chatter about Palantir has quieted.",
+   "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
+   "dataThrough": "Dec 17, 2026",
+   "source": {
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-PLTR-dev-chatter"
+   },
+   "url": "https://theotherdata.com/#/PLTR"
+  },
+  {
+   "ticker": "SHOP",
+   "company": "Shopify",
+   "id": "dev-chatter",
+   "signal": "Developer chatter about Shopify",
+   "change": "−41% (37 → 22)",
+   "pct": -40.5,
+   "direction": "down",
+   "basis": "vs the 4 weeks before",
+   "reading": "headwind",
+   "strength": "mild",
+   "plain": "Developer chatter about Shopify has quieted.",
+   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Developers talk about the platforms they build on.",
+   "dataThrough": "Dec 17, 2026",
+   "source": {
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
+   },
+   "url": "https://theotherdata.com/#/SHOP"
+  },
+  {
    "ticker": "META",
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
    "signal": "Instagram curiosity",
-   "change": "−37% (678.07K → 429.47K)",
-   "pct": -36.7,
+   "change": "−35% (656.26K → 429.33K)",
+   "pct": -34.6,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -47,7 +99,7 @@
    "plain": "Interest in Instagram is cooling off.",
    "what": "How many people look up “Instagram” on Wikipedia each day.",
    "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 15, 2026",
+   "dataThrough": "Dec 16, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
@@ -64,8 +116,8 @@
    "company": "Alphabet (Google)",
    "id": "gemini-curiosity",
    "signal": "Gemini curiosity",
-   "change": "−33% (81,405 → 54,850)",
-   "pct": -32.6,
+   "change": "−31% (79,050 → 54,592)",
+   "pct": -30.9,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -73,7 +125,7 @@
    "plain": "Curiosity about Gemini is fading versus recent weeks.",
    "what": "How many people look up “Google Gemini” on Wikipedia each day.",
    "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 15, 2026",
+   "dataThrough": "Dec 16, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
@@ -84,58 +136,6 @@
     "url": "https://theotherdata.com/scoreboard#s-GOOGL-gemini-curiosity"
    },
    "url": "https://theotherdata.com/#/GOOGL"
-  },
-  {
-   "ticker": "MSFT",
-   "company": "Microsoft",
-   "id": "copilot-curiosity",
-   "signal": "Copilot curiosity",
-   "change": "−30% (32,946 → 23,081)",
-   "pct": -29.9,
-   "direction": "down",
-   "basis": "vs the 28 days before",
-   "reading": "headwind",
-   "strength": "notable",
-   "plain": "Curiosity about Copilot is fading versus recent weeks.",
-   "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
-   "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
-   "dataThrough": "Dec 15, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-curiosity"
-   },
-   "url": "https://theotherdata.com/#/MSFT"
-  },
-  {
-   "ticker": "RDDT",
-   "company": "Reddit",
-   "id": "reddit-curiosity",
-   "signal": "Reddit curiosity",
-   "change": "+29% (225.99K → 292.03K)",
-   "pct": 29.2,
-   "direction": "up",
-   "basis": "vs the 28 days before",
-   "reading": "tailwind",
-   "strength": "notable",
-   "plain": "More people are looking up Reddit than in recent weeks.",
-   "what": "How many people look up “Reddit” on Wikipedia each day.",
-   "why": "Reddit makes money from ads shown to its visitors, so more people paying attention to Reddit can mean more users and more ad space to sell.",
-   "dataThrough": "Dec 15, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Reddit"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-RDDT-reddit-curiosity"
-   },
-   "url": "https://theotherdata.com/#/RDDT"
   }
  ],
  "story": {
