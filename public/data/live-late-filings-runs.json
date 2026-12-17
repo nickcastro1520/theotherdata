@@ -1,5 +1,5 @@
 {
- "lastSuccess": "2026-12-16",
- "lastRunAt": "2026-12-16T20:19:10+00:00",
+ "lastSuccess": "2026-12-17",
+ "lastRunAt": "2026-12-17T17:14:53+00:00",
  "note": "Date (New York) of the last successful run of scripts/live/log.py; used to detect days with no run."
 }
