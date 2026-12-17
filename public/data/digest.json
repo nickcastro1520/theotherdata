@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W51",
  "weekOf": "Dec 14, 2026",
- "generatedAt": "2026-12-17T15:38:20.224Z",
- "dataUpdatedAt": "2026-12-17T15:13:34.623Z",
+ "generatedAt": "2026-12-17T20:49:26.266Z",
+ "dataUpdatedAt": "2026-12-17T20:39:24.896Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Tech chatter about Palantir",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -60,6 +60,32 @@
    "url": "https://theotherdata.com/#/PLTR"
   },
   {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "id": "copilot-chatter",
+   "signal": "Developer chatter about Copilot",
+   "change": "−38% (55 → 34)",
+   "pct": -38.2,
+   "direction": "down",
+   "basis": "vs the 4 weeks before",
+   "reading": "headwind",
+   "strength": "mild",
+   "plain": "Developer chatter about Copilot has slowed.",
+   "what": "How often “copilot” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "GitHub Copilot, owned by Microsoft, is one of the most-used AI coding tools.",
+   "dataThrough": "Dec 17, 2026",
+   "source": {
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=copilot&type=story"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-chatter"
+   },
+   "url": "https://theotherdata.com/#/MSFT"
+  },
+  {
    "ticker": "META",
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
@@ -110,32 +136,6 @@
     "url": "https://theotherdata.com/scoreboard#s-GOOGL-gemini-curiosity"
    },
    "url": "https://theotherdata.com/#/GOOGL"
-  },
-  {
-   "ticker": "MSFT",
-   "company": "Microsoft",
-   "id": "copilot-curiosity",
-   "signal": "Copilot curiosity",
-   "change": "−29% (32,495 → 23,004)",
-   "pct": -29.2,
-   "direction": "down",
-   "basis": "vs the 28 days before",
-   "reading": "headwind",
-   "strength": "notable",
-   "plain": "Curiosity about Copilot is fading versus recent weeks.",
-   "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
-   "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
-   "dataThrough": "Dec 16, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-curiosity"
-   },
-   "url": "https://theotherdata.com/#/MSFT"
   }
  ],
  "story": {
