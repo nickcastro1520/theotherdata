@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W51",
  "weekOf": "Dec 14, 2026",
- "generatedAt": "2026-12-17T20:49:26.266Z",
- "dataUpdatedAt": "2026-12-17T20:39:24.896Z",
+ "generatedAt": "2026-12-18T05:51:51.963Z",
+ "dataUpdatedAt": "2026-12-18T05:39:17.705Z",
  "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Tech chatter about Palantir",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -38,8 +38,8 @@
    "company": "Palantir",
    "id": "dev-chatter",
    "signal": "Tech chatter about Palantir",
-   "change": "−52% (21 → 10)",
-   "pct": -52.4,
+   "change": "−50% (22 → 11)",
+   "pct": -50,
    "direction": "down",
    "basis": "vs the 4 weeks before",
    "reading": "headwind",
@@ -47,7 +47,7 @@
    "plain": "Tech chatter about Palantir has quieted.",
    "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
    "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
-   "dataThrough": "Dec 17, 2026",
+   "dataThrough": "Dec 18, 2026",
    "source": {
     "name": "Hacker News (Algolia search API)",
     "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
@@ -64,16 +64,16 @@
    "company": "Microsoft",
    "id": "copilot-chatter",
    "signal": "Developer chatter about Copilot",
-   "change": "−38% (55 → 34)",
-   "pct": -38.2,
+   "change": "−46% (57 → 31)",
+   "pct": -45.6,
    "direction": "down",
    "basis": "vs the 4 weeks before",
    "reading": "headwind",
-   "strength": "mild",
+   "strength": "notable",
    "plain": "Developer chatter about Copilot has slowed.",
    "what": "How often “copilot” shows up in stories posted to Hacker News, the news board many software engineers read.",
    "why": "GitHub Copilot, owned by Microsoft, is one of the most-used AI coding tools.",
-   "dataThrough": "Dec 17, 2026",
+   "dataThrough": "Dec 18, 2026",
    "source": {
     "name": "Hacker News (Algolia search API)",
     "url": "https://hn.algolia.com/?dateRange=pastMonth&query=copilot&type=story"
@@ -90,8 +90,8 @@
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
    "signal": "Instagram curiosity",
-   "change": "−35% (656.26K → 429.33K)",
-   "pct": -34.6,
+   "change": "−32% (634.09K → 429.14K)",
+   "pct": -32.3,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -99,7 +99,7 @@
    "plain": "Interest in Instagram is cooling off.",
    "what": "How many people look up “Instagram” on Wikipedia each day.",
    "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 16, 2026",
+   "dataThrough": "Dec 17, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
@@ -116,8 +116,8 @@
    "company": "Alphabet (Google)",
    "id": "gemini-curiosity",
    "signal": "Gemini curiosity",
-   "change": "−31% (79,050 → 54,592)",
-   "pct": -30.9,
+   "change": "−29% (76,569 → 54,115)",
+   "pct": -29.3,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -125,7 +125,7 @@
    "plain": "Curiosity about Gemini is fading versus recent weeks.",
    "what": "How many people look up “Google Gemini” on Wikipedia each day.",
    "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 16, 2026",
+   "dataThrough": "Dec 17, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
@@ -151,7 +151,7 @@
   ],
   "url": "https://theotherdata.com/#/NVO"
  },
- "trackLine": "In our backtest (Jan 2023–Oct 2026), the stock moved the way the lean pointed over the next month 49.6% of the time (537 of 1083). Beat the market (did it do better than the S&P 500 over the same month, the tougher test): 49.2% (529 of 1075). That's about a coin flip, so treat these as conversation starters, not predictions. Live since Oct 7, 2026: 62 of 148 right on up/down, 72 of 148 beat the market.",
+ "trackLine": "In our backtest (Jan 2023–Oct 2026), the stock moved the way the lean pointed over the next month 49.6% of the time (537 of 1083). Beat the market (did it do better than the S&P 500 over the same month, the tougher test): 49.2% (529 of 1075). That's about a coin flip, so treat these as conversation starters, not predictions. Live since Oct 7, 2026: 77 of 172 right on up/down, 87 of 172 beat the market.",
  "links": {
   "site": "https://theotherdata.com",
   "track": "https://theotherdata.com/track",
