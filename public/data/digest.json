@@ -2,9 +2,9 @@
  "version": 1,
  "issueId": "2026-W51",
  "weekOf": "Dec 14, 2026",
- "generatedAt": "2026-12-18T05:51:51.963Z",
- "dataUpdatedAt": "2026-12-18T05:39:17.705Z",
- "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Tech chatter about Palantir",
+ "generatedAt": "2026-12-18T20:54:41.608Z",
+ "dataUpdatedAt": "2026-12-18T20:38:46.222Z",
+ "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Developer chatter about Shopify",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
@@ -34,12 +34,38 @@
    "url": "https://theotherdata.com/#/NVO"
   },
   {
+   "ticker": "SHOP",
+   "company": "Shopify",
+   "id": "dev-chatter",
+   "signal": "Developer chatter about Shopify",
+   "change": "+77% (22 → 39)",
+   "pct": 77.3,
+   "direction": "up",
+   "basis": "vs the 4 weeks before",
+   "reading": "tailwind",
+   "strength": "notable",
+   "plain": "Developers are talking about Shopify more than usual.",
+   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Developers talk about the platforms they build on.",
+   "dataThrough": "Dec 18, 2026",
+   "source": {
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
+   },
+   "url": "https://theotherdata.com/#/SHOP"
+  },
+  {
    "ticker": "PLTR",
    "company": "Palantir",
    "id": "dev-chatter",
    "signal": "Tech chatter about Palantir",
-   "change": "−50% (22 → 11)",
-   "pct": -50,
+   "change": "−48% (21 → 11)",
+   "pct": -47.6,
    "direction": "down",
    "basis": "vs the 4 weeks before",
    "reading": "headwind",
@@ -64,12 +90,12 @@
    "company": "Microsoft",
    "id": "copilot-chatter",
    "signal": "Developer chatter about Copilot",
-   "change": "−46% (57 → 31)",
-   "pct": -45.6,
+   "change": "−43% (54 → 31)",
+   "pct": -42.6,
    "direction": "down",
    "basis": "vs the 4 weeks before",
    "reading": "headwind",
-   "strength": "notable",
+   "strength": "mild",
    "plain": "Developer chatter about Copilot has slowed.",
    "what": "How often “copilot” shows up in stories posted to Hacker News, the news board many software engineers read.",
    "why": "GitHub Copilot, owned by Microsoft, is one of the most-used AI coding tools.",
@@ -110,32 +136,6 @@
     "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
    },
    "url": "https://theotherdata.com/#/META"
-  },
-  {
-   "ticker": "GOOGL",
-   "company": "Alphabet (Google)",
-   "id": "gemini-curiosity",
-   "signal": "Gemini curiosity",
-   "change": "−29% (76,569 → 54,115)",
-   "pct": -29.3,
-   "direction": "down",
-   "basis": "vs the 28 days before",
-   "reading": "headwind",
-   "strength": "notable",
-   "plain": "Curiosity about Gemini is fading versus recent weeks.",
-   "what": "How many people look up “Google Gemini” on Wikipedia each day.",
-   "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 17, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-GOOGL-gemini-curiosity"
-   },
-   "url": "https://theotherdata.com/#/GOOGL"
   }
  ],
  "story": {
