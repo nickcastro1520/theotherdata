@@ -2,9 +2,9 @@
  "version": 1,
  "issueId": "2026-W51",
  "weekOf": "Dec 14, 2026",
- "generatedAt": "2026-12-20T14:57:30.854Z",
- "dataUpdatedAt": "2026-12-20T14:40:52.261Z",
- "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Developer chatter about Shopify",
+ "generatedAt": "2026-12-20T23:55:04.583Z",
+ "dataUpdatedAt": "2026-12-20T23:43:04.376Z",
+ "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Tech chatter about Palantir",
  "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
@@ -34,38 +34,38 @@
    "url": "https://theotherdata.com/#/NVO"
   },
   {
-   "ticker": "SHOP",
-   "company": "Shopify",
+   "ticker": "PLTR",
+   "company": "Palantir",
    "id": "dev-chatter",
-   "signal": "Developer chatter about Shopify",
-   "change": "+121% (24 → 53)",
-   "pct": 120.8,
-   "direction": "up",
+   "signal": "Tech chatter about Palantir",
+   "change": "−45% (22 → 12)",
+   "pct": -45.5,
+   "direction": "down",
    "basis": "vs the 4 weeks before",
-   "reading": "tailwind",
+   "reading": "headwind",
    "strength": "notable",
-   "plain": "Developers are talking about Shopify more than usual.",
-   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Developers talk about the platforms they build on.",
+   "plain": "Tech chatter about Palantir has quieted.",
+   "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
    "dataThrough": "Dec 20, 2026",
    "source": {
     "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
    },
    "testStatus": {
     "label": "Tested: no predictive power found",
     "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
+    "url": "https://theotherdata.com/scoreboard#s-PLTR-dev-chatter"
    },
-   "url": "https://theotherdata.com/#/SHOP"
+   "url": "https://theotherdata.com/#/PLTR"
   },
   {
    "ticker": "MSFT",
    "company": "Microsoft",
    "id": "copilot-chatter",
    "signal": "Developer chatter about Copilot",
-   "change": "−33% (54 → 36)",
-   "pct": -33.3,
+   "change": "−32% (53 → 36)",
+   "pct": -32.1,
    "direction": "down",
    "basis": "vs the 4 weeks before",
    "reading": "headwind",
