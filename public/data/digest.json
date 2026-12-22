@@ -2,18 +2,18 @@
  "version": 1,
  "issueId": "2026-W52",
  "weekOf": "Dec 21, 2026",
- "generatedAt": "2026-12-22T02:27:48.575Z",
- "dataUpdatedAt": "2026-12-22T02:14:03.515Z",
- "subject": "This week's strangest signals: Developer chatter about Shopify, Tech chatter about Palantir",
- "preheader": "Developer chatter about Shopify for Shopify: +68% (22 → 37) vs the 4 weeks before. Plus 4 more offbeat moves, explained in plain English.",
+ "generatedAt": "2026-12-22T12:09:13.128Z",
+ "dataUpdatedAt": "2026-12-22T11:50:26.040Z",
+ "subject": "This week's strangest signals: Developer chatter about Shopify, Gemini curiosity, Egg prices",
+ "preheader": "Developer chatter about Shopify for Shopify: +58% (24 → 38) vs the 4 weeks before. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
    "ticker": "SHOP",
    "company": "Shopify",
    "id": "dev-chatter",
    "signal": "Developer chatter about Shopify",
-   "change": "+68% (22 → 37)",
-   "pct": 68.2,
+   "change": "+58% (24 → 38)",
+   "pct": 58.3,
    "direction": "up",
    "basis": "vs the 4 weeks before",
    "reading": "tailwind",
@@ -34,38 +34,12 @@
    "url": "https://theotherdata.com/#/SHOP"
   },
   {
-   "ticker": "PLTR",
-   "company": "Palantir",
-   "id": "dev-chatter",
-   "signal": "Tech chatter about Palantir",
-   "change": "−45% (22 → 12)",
-   "pct": -45.5,
-   "direction": "down",
-   "basis": "vs the 4 weeks before",
-   "reading": "headwind",
-   "strength": "notable",
-   "plain": "Tech chatter about Palantir has quieted.",
-   "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
-   "dataThrough": "Dec 22, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-PLTR-dev-chatter"
-   },
-   "url": "https://theotherdata.com/#/PLTR"
-  },
-  {
    "ticker": "GOOGL",
    "company": "Alphabet (Google)",
    "id": "gemini-curiosity",
    "signal": "Gemini curiosity",
-   "change": "−30% (73,520 → 51,686)",
-   "pct": -29.7,
+   "change": "−30% (71,760 → 50,359)",
+   "pct": -29.8,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -73,7 +47,7 @@
    "plain": "Curiosity about Gemini is fading versus recent weeks.",
    "what": "How many people look up “Google Gemini” on Wikipedia each day.",
    "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 20, 2026",
+   "dataThrough": "Dec 21, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
@@ -116,8 +90,8 @@
    "company": "Microsoft",
    "id": "copilot-curiosity",
    "signal": "Copilot curiosity",
-   "change": "−27% (31,157 → 22,618)",
-   "pct": -27.4,
+   "change": "−27% (30,745 → 22,456)",
+   "pct": -27,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -125,7 +99,7 @@
    "plain": "Curiosity about Copilot is fading versus recent weeks.",
    "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
    "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
-   "dataThrough": "Dec 20, 2026",
+   "dataThrough": "Dec 21, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
@@ -136,13 +110,39 @@
     "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-curiosity"
    },
    "url": "https://theotherdata.com/#/MSFT"
+  },
+  {
+   "ticker": "META",
+   "company": "Meta Platforms",
+   "id": "instagram-curiosity",
+   "signal": "Instagram curiosity",
+   "change": "−25% (558.53K → 417.49K)",
+   "pct": -25.3,
+   "direction": "down",
+   "basis": "vs the 28 days before",
+   "reading": "headwind",
+   "strength": "notable",
+   "plain": "Interest in Instagram is cooling off.",
+   "what": "How many people look up “Instagram” on Wikipedia each day.",
+   "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
+   "dataThrough": "Dec 21, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
+   },
+   "url": "https://theotherdata.com/#/META"
   }
  ],
  "story": {
   "ticker": "SHOP",
   "company": "Shopify",
   "signal": "Developer chatter about Shopify",
-  "title": "Developer chatter about Shopify rose 68% (22 → 37) (vs the 4 weeks before)",
+  "title": "Developer chatter about Shopify rose 58% (24 → 38) (vs the 4 weeks before)",
   "paragraphs": [
    "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read. It is a rough gauge of developer chatter.",
    "Why it might matter for Shopify: developers talk about the platforms they build on. A rise in chatter often follows big product launches; a slump can mean attention has moved elsewhere.",
