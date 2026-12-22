@@ -2,62 +2,62 @@
  "version": 1,
  "issueId": "2026-W52",
  "weekOf": "Dec 21, 2026",
- "generatedAt": "2026-12-21T18:13:56.222Z",
- "dataUpdatedAt": "2026-12-21T17:59:38.530Z",
- "subject": "This week's strangest signals: Ozempic/Wegovy usage footprint, Developer chatter about Copilot",
- "preheader": "Ozempic/Wegovy usage footprint for Novo Nordisk: −59% (11,819 → 4,820) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
+ "generatedAt": "2026-12-22T02:27:48.575Z",
+ "dataUpdatedAt": "2026-12-22T02:14:03.515Z",
+ "subject": "This week's strangest signals: Developer chatter about Shopify, Tech chatter about Palantir",
+ "preheader": "Developer chatter about Shopify for Shopify: +68% (22 → 37) vs the 4 weeks before. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
-   "ticker": "NVO",
-   "company": "Novo Nordisk",
-   "id": "semaglutide-reports",
-   "signal": "Ozempic/Wegovy usage footprint",
-   "change": "−59% (11,819 → 4,820)",
-   "pct": -59.2,
-   "direction": "down",
-   "basis": "vs the same period last year",
-   "reading": "headwind",
-   "strength": "notable",
-   "plain": "Report volume is below a year ago.",
-   "what": "Reports of side effects filed with the FDA that mention semaglutide, Novo's blockbuster drug.",
-   "why": "More patients means more reports, so the trend is a rough proxy for how fast use is growing in the U.S. Caveat: a spike can also flag a real safety issue.",
-   "dataThrough": "Sep 2026",
-   "source": {
-    "name": "openFDA (U.S. Food & Drug Administration)",
-    "url": "https://open.fda.gov/apis/drug/event/"
-   },
-   "testStatus": {
-    "label": "Not tested yet",
-    "status": "untested",
-    "url": "https://theotherdata.com/scoreboard#s-NVO-semaglutide-reports"
-   },
-   "url": "https://theotherdata.com/#/NVO"
-  },
-  {
-   "ticker": "MSFT",
-   "company": "Microsoft",
-   "id": "copilot-chatter",
-   "signal": "Developer chatter about Copilot",
-   "change": "−33% (51 → 34)",
-   "pct": -33.3,
-   "direction": "down",
+   "ticker": "SHOP",
+   "company": "Shopify",
+   "id": "dev-chatter",
+   "signal": "Developer chatter about Shopify",
+   "change": "+68% (22 → 37)",
+   "pct": 68.2,
+   "direction": "up",
    "basis": "vs the 4 weeks before",
-   "reading": "headwind",
-   "strength": "mild",
-   "plain": "Developer chatter about Copilot has slowed.",
-   "what": "How often “copilot” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "GitHub Copilot, owned by Microsoft, is one of the most-used AI coding tools.",
-   "dataThrough": "Dec 21, 2026",
+   "reading": "tailwind",
+   "strength": "notable",
+   "plain": "Developers are talking about Shopify more than usual.",
+   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Developers talk about the platforms they build on.",
+   "dataThrough": "Dec 22, 2026",
    "source": {
     "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=copilot&type=story"
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
    },
    "testStatus": {
     "label": "Tested: no predictive power found",
     "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-chatter"
+    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
    },
-   "url": "https://theotherdata.com/#/MSFT"
+   "url": "https://theotherdata.com/#/SHOP"
+  },
+  {
+   "ticker": "PLTR",
+   "company": "Palantir",
+   "id": "dev-chatter",
+   "signal": "Tech chatter about Palantir",
+   "change": "−45% (22 → 12)",
+   "pct": -45.5,
+   "direction": "down",
+   "basis": "vs the 4 weeks before",
+   "reading": "headwind",
+   "strength": "notable",
+   "plain": "Tech chatter about Palantir has quieted.",
+   "what": "How often “palantir” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Palantir sells software to governments and big companies, so engineers' attention is a rough read on how central it is to the AI conversation.",
+   "dataThrough": "Dec 22, 2026",
+   "source": {
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=palantir&type=story"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-PLTR-dev-chatter"
+   },
+   "url": "https://theotherdata.com/#/PLTR"
   },
   {
    "ticker": "GOOGL",
@@ -86,70 +86,70 @@
    "url": "https://theotherdata.com/#/GOOGL"
   },
   {
-   "ticker": "META",
-   "company": "Meta Platforms",
-   "id": "instagram-curiosity",
-   "signal": "Instagram curiosity",
-   "change": "−27% (580.55K → 421.82K)",
-   "pct": -27.3,
+   "ticker": "WMT",
+   "company": "Walmart",
+   "id": "egg-prices",
+   "signal": "Egg prices",
+   "change": "−28% ($3.17/dozen → $2.30/dozen)",
+   "pct": -27.6,
    "direction": "down",
-   "basis": "vs the 28 days before",
+   "basis": "vs the same period last year",
    "reading": "headwind",
    "strength": "notable",
-   "plain": "Interest in Instagram is cooling off.",
-   "what": "How many people look up “Instagram” on Wikipedia each day.",
-   "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 20, 2026",
+   "plain": "Grocery staples are cheaper than a year ago, easing the pressure to trade down.",
+   "what": "What a dozen eggs costs at the store on average, from the Bureau of Labor Statistics.",
+   "why": "When grocery bills jump, shoppers have historically traded down to discount grocers, and Walmart is the biggest one.",
+   "dataThrough": "Nov 2026",
    "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
+    "name": "FRED, Federal Reserve Bank of St. Louis",
+    "url": "https://fred.stlouisfed.org/series/APU0000708111"
    },
    "testStatus": {
     "label": "Tested: no predictive power found",
     "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
+    "url": "https://theotherdata.com/scoreboard#s-WMT-egg-prices"
    },
-   "url": "https://theotherdata.com/#/META"
+   "url": "https://theotherdata.com/#/WMT"
   },
   {
-   "ticker": "ONON",
-   "company": "On Holding",
-   "id": "on-curiosity",
-   "signal": "On curiosity",
-   "change": "−24% (23,841 → 18,062)",
-   "pct": -24.2,
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "id": "copilot-curiosity",
+   "signal": "Copilot curiosity",
+   "change": "−27% (31,157 → 22,618)",
+   "pct": -27.4,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
    "strength": "notable",
-   "plain": "Public curiosity about On is fading.",
-   "what": "How many people look up “On (company)” on Wikipedia each day.",
-   "why": "On is a fast-growing brand, and its growth depends on more people discovering its shoes.",
+   "plain": "Curiosity about Copilot is fading versus recent weeks.",
+   "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
+   "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
    "dataThrough": "Dec 20, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=On_(company)"
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
    },
    "testStatus": {
     "label": "Tested: no predictive power found",
     "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-ONON-on-curiosity"
+    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-curiosity"
    },
-   "url": "https://theotherdata.com/#/ONON"
+   "url": "https://theotherdata.com/#/MSFT"
   }
  ],
  "story": {
-  "ticker": "NVO",
-  "company": "Novo Nordisk",
-  "signal": "Ozempic/Wegovy usage footprint",
-  "title": "Ozempic/Wegovy usage footprint fell 59% (11,819 → 4,820) (vs the same period last year)",
+  "ticker": "SHOP",
+  "company": "Shopify",
+  "signal": "Developer chatter about Shopify",
+  "title": "Developer chatter about Shopify rose 68% (22 → 37) (vs the 4 weeks before)",
   "paragraphs": [
-   "Reports of side effects filed with the FDA that mention semaglutide, Novo's blockbuster drug. Report counts tend to grow with the number of people taking a drug.",
-   "Why it might matter for Novo Nordisk: more patients means more reports, so the trend is a rough proxy for how fast use is growing in the U.S. Caveat: a spike can also flag a real safety issue.",
-   "What it shows now: report volume is below a year ago.",
-   "Test status: Not tested yet."
+   "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read. It is a rough gauge of developer chatter.",
+   "Why it might matter for Shopify: developers talk about the platforms they build on. A rise in chatter often follows big product launches; a slump can mean attention has moved elsewhere.",
+   "What it shows now: developers are talking about Shopify more than usual.",
+   "Test status: Tested: no predictive power found. In our backtest this signal did not predict the stock better than chance."
   ],
-  "url": "https://theotherdata.com/#/NVO"
+  "url": "https://theotherdata.com/#/SHOP"
  },
  "trackLine": "In our backtest (Jan 2023–Oct 2026), the stock moved the way the lean pointed over the next month 49.6% of the time (537 of 1083). Beat the market (did it do better than the S&P 500 over the same month, the tougher test): 49.2% (529 of 1075). That's about a coin flip, so treat these as conversation starters, not predictions. Live since Oct 7, 2026: 77 of 172 right on up/down, 87 of 172 beat the market.",
  "links": {
