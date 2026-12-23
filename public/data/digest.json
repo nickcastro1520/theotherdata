@@ -2,18 +2,18 @@
  "version": 1,
  "issueId": "2026-W52",
  "weekOf": "Dec 21, 2026",
- "generatedAt": "2026-12-23T00:44:47.455Z",
- "dataUpdatedAt": "2026-12-23T00:34:51.144Z",
+ "generatedAt": "2026-12-23T11:54:46.747Z",
+ "dataUpdatedAt": "2026-12-23T11:40:02.994Z",
  "subject": "This week's strangest signals: Gemini curiosity, Egg prices, Copilot curiosity",
- "preheader": "Gemini curiosity for Alphabet (Google): −30% (71,760 → 50,359) vs the 28 days before. Plus 4 more offbeat moves, explained in plain English.",
+ "preheader": "Gemini curiosity for Alphabet (Google): −29% (69,354 → 49,484) vs the 28 days before. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
    "ticker": "GOOGL",
    "company": "Alphabet (Google)",
    "id": "gemini-curiosity",
    "signal": "Gemini curiosity",
-   "change": "−30% (71,760 → 50,359)",
-   "pct": -29.8,
+   "change": "−29% (69,354 → 49,484)",
+   "pct": -28.7,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -21,7 +21,7 @@
    "plain": "Curiosity about Gemini is fading versus recent weeks.",
    "what": "How many people look up “Google Gemini” on Wikipedia each day.",
    "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 21, 2026",
+   "dataThrough": "Dec 22, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
@@ -64,8 +64,8 @@
    "company": "Microsoft",
    "id": "copilot-curiosity",
    "signal": "Copilot curiosity",
-   "change": "−27% (30,745 → 22,456)",
-   "pct": -27,
+   "change": "−26% (30,166 → 22,296)",
+   "pct": -26.1,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -73,7 +73,7 @@
    "plain": "Curiosity about Copilot is fading versus recent weeks.",
    "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
    "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
-   "dataThrough": "Dec 21, 2026",
+   "dataThrough": "Dec 22, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
@@ -86,20 +86,46 @@
    "url": "https://theotherdata.com/#/MSFT"
   },
   {
+   "ticker": "LLY",
+   "company": "Eli Lilly",
+   "id": "tirzepatide-reports",
+   "signal": "Mounjaro/Zepbound usage footprint",
+   "change": "+13% (17,787 → 20,108)",
+   "pct": 13,
+   "direction": "up",
+   "basis": "vs the same period last year",
+   "reading": "tailwind",
+   "strength": "mild",
+   "plain": "The drug's footprint is growing versus a year ago.",
+   "what": "Reports of side effects filed with the FDA that mention tirzepatide, Lilly's blockbuster weight-loss and diabetes drug.",
+   "why": "More patients means more reports, so the trend is a rough, unusual proxy for how fast use is growing.",
+   "dataThrough": "Sep 2026",
+   "source": {
+    "name": "openFDA (U.S. Food & Drug Administration)",
+    "url": "https://open.fda.gov/apis/drug/event/"
+   },
+   "testStatus": {
+    "label": "Not tested yet",
+    "status": "untested",
+    "url": "https://theotherdata.com/scoreboard#s-LLY-tirzepatide-reports"
+   },
+   "url": "https://theotherdata.com/#/LLY"
+  },
+  {
    "ticker": "META",
    "company": "Meta Platforms",
    "id": "instagram-curiosity",
    "signal": "Instagram curiosity",
-   "change": "−25% (558.53K → 417.49K)",
-   "pct": -25.3,
+   "change": "−23% (536.42K → 415.48K)",
+   "pct": -22.5,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
-   "strength": "notable",
+   "strength": "mild",
    "plain": "Interest in Instagram is cooling off.",
    "what": "How many people look up “Instagram” on Wikipedia each day.",
    "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 21, 2026",
+   "dataThrough": "Dec 22, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
@@ -110,39 +136,13 @@
     "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
    },
    "url": "https://theotherdata.com/#/META"
-  },
-  {
-   "ticker": "ONON",
-   "company": "On Holding",
-   "id": "on-curiosity",
-   "signal": "On curiosity",
-   "change": "−23% (23,540 → 18,034)",
-   "pct": -23.4,
-   "direction": "down",
-   "basis": "vs the 28 days before",
-   "reading": "headwind",
-   "strength": "mild",
-   "plain": "Public curiosity about On is fading.",
-   "what": "How many people look up “On (company)” on Wikipedia each day.",
-   "why": "On is a fast-growing brand, and its growth depends on more people discovering its shoes.",
-   "dataThrough": "Dec 21, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=On_(company)"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-ONON-on-curiosity"
-   },
-   "url": "https://theotherdata.com/#/ONON"
   }
  ],
  "story": {
   "ticker": "GOOGL",
   "company": "Alphabet (Google)",
   "signal": "Gemini curiosity",
-  "title": "Gemini curiosity fell 30% (71,760 → 50,359) (vs the 28 days before)",
+  "title": "Gemini curiosity fell 29% (69,354 → 49,484) (vs the 28 days before)",
   "paragraphs": [
    "How many people look up “Google Gemini” on Wikipedia each day. It is a free, public stand-in for search interest: when curiosity spikes, pageviews usually spike too.",
    "Why it might matter for Alphabet (Google): gemini is Google's answer to ChatGPT and the AI layer inside Search. Rising public curiosity is a free read on whether regular people are noticing it.",
