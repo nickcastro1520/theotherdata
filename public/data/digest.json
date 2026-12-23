@@ -2,37 +2,11 @@
  "version": 1,
  "issueId": "2026-W52",
  "weekOf": "Dec 21, 2026",
- "generatedAt": "2026-12-22T19:42:24.815Z",
- "dataUpdatedAt": "2026-12-22T19:28:45.389Z",
- "subject": "This week's strangest signals: Developer chatter about Copilot, Gemini curiosity, Egg prices",
- "preheader": "Developer chatter about Copilot for Microsoft: −33% (52 → 35) vs the 4 weeks before. Plus 4 more offbeat moves, explained in plain English.",
+ "generatedAt": "2026-12-23T00:44:47.455Z",
+ "dataUpdatedAt": "2026-12-23T00:34:51.144Z",
+ "subject": "This week's strangest signals: Gemini curiosity, Egg prices, Copilot curiosity",
+ "preheader": "Gemini curiosity for Alphabet (Google): −30% (71,760 → 50,359) vs the 28 days before. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
-  {
-   "ticker": "MSFT",
-   "company": "Microsoft",
-   "id": "copilot-chatter",
-   "signal": "Developer chatter about Copilot",
-   "change": "−33% (52 → 35)",
-   "pct": -32.7,
-   "direction": "down",
-   "basis": "vs the 4 weeks before",
-   "reading": "headwind",
-   "strength": "mild",
-   "plain": "Developer chatter about Copilot has slowed.",
-   "what": "How often “copilot” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "GitHub Copilot, owned by Microsoft, is one of the most-used AI coding tools.",
-   "dataThrough": "Dec 22, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=copilot&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-chatter"
-   },
-   "url": "https://theotherdata.com/#/MSFT"
-  },
   {
    "ticker": "GOOGL",
    "company": "Alphabet (Google)",
@@ -84,6 +58,32 @@
     "url": "https://theotherdata.com/scoreboard#s-WMT-egg-prices"
    },
    "url": "https://theotherdata.com/#/WMT"
+  },
+  {
+   "ticker": "MSFT",
+   "company": "Microsoft",
+   "id": "copilot-curiosity",
+   "signal": "Copilot curiosity",
+   "change": "−27% (30,745 → 22,456)",
+   "pct": -27,
+   "direction": "down",
+   "basis": "vs the 28 days before",
+   "reading": "headwind",
+   "strength": "notable",
+   "plain": "Curiosity about Copilot is fading versus recent weeks.",
+   "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
+   "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
+   "dataThrough": "Dec 21, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-curiosity"
+   },
+   "url": "https://theotherdata.com/#/MSFT"
   },
   {
    "ticker": "META",
@@ -139,17 +139,17 @@
   }
  ],
  "story": {
-  "ticker": "MSFT",
-  "company": "Microsoft",
-  "signal": "Developer chatter about Copilot",
-  "title": "Developer chatter about Copilot fell 33% (52 → 35) (vs the 4 weeks before)",
+  "ticker": "GOOGL",
+  "company": "Alphabet (Google)",
+  "signal": "Gemini curiosity",
+  "title": "Gemini curiosity fell 30% (71,760 → 50,359) (vs the 28 days before)",
   "paragraphs": [
-   "How often “copilot” shows up in stories posted to Hacker News, the news board many software engineers read. It is a rough gauge of developer chatter.",
-   "Why it might matter for Microsoft: gitHub Copilot, owned by Microsoft, is one of the most-used AI coding tools. Engineers discussing it is a sign it stays relevant in a crowded field.",
-   "What it shows now: developer chatter about Copilot has slowed.",
+   "How many people look up “Google Gemini” on Wikipedia each day. It is a free, public stand-in for search interest: when curiosity spikes, pageviews usually spike too.",
+   "Why it might matter for Alphabet (Google): gemini is Google's answer to ChatGPT and the AI layer inside Search. Rising public curiosity is a free read on whether regular people are noticing it.",
+   "What it shows now: curiosity about Gemini is fading versus recent weeks.",
    "Test status: Tested: no predictive power found. In our backtest this signal did not predict the stock better than chance."
   ],
-  "url": "https://theotherdata.com/#/MSFT"
+  "url": "https://theotherdata.com/#/GOOGL"
  },
  "trackLine": "In our backtest (Jan 2023–Oct 2026), the stock moved the way the lean pointed over the next month 49.6% of the time (537 of 1083). Beat the market (did it do better than the S&P 500 over the same month, the tougher test): 49.2% (529 of 1075). That's about a coin flip, so treat these as conversation starters, not predictions. Live since Oct 7, 2026: 77 of 172 right on up/down, 87 of 172 beat the market.",
  "links": {
