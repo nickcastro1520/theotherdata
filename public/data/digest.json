@@ -2,36 +2,36 @@
  "version": 1,
  "issueId": "2026-W52",
  "weekOf": "Dec 21, 2026",
- "generatedAt": "2026-12-24T00:37:07.336Z",
- "dataUpdatedAt": "2026-12-24T00:31:09.114Z",
- "subject": "This week's strangest signals: Gemini curiosity, Egg prices, Copilot curiosity",
- "preheader": "Gemini curiosity for Alphabet (Google): −29% (69,354 → 49,484) vs the 28 days before. Plus 4 more offbeat moves, explained in plain English.",
+ "generatedAt": "2026-12-24T12:07:22.589Z",
+ "dataUpdatedAt": "2026-12-24T11:45:01.213Z",
+ "subject": "This week's strangest signals: Developer chatter about Shopify, Egg prices, Gemini curiosity",
+ "preheader": "Developer chatter about Shopify for Shopify: +43% (28 → 40) vs the 4 weeks before. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
   {
-   "ticker": "GOOGL",
-   "company": "Alphabet (Google)",
-   "id": "gemini-curiosity",
-   "signal": "Gemini curiosity",
-   "change": "−29% (69,354 → 49,484)",
-   "pct": -28.7,
-   "direction": "down",
-   "basis": "vs the 28 days before",
-   "reading": "headwind",
-   "strength": "notable",
-   "plain": "Curiosity about Gemini is fading versus recent weeks.",
-   "what": "How many people look up “Google Gemini” on Wikipedia each day.",
-   "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 22, 2026",
+   "ticker": "SHOP",
+   "company": "Shopify",
+   "id": "dev-chatter",
+   "signal": "Developer chatter about Shopify",
+   "change": "+43% (28 → 40)",
+   "pct": 42.9,
+   "direction": "up",
+   "basis": "vs the 4 weeks before",
+   "reading": "tailwind",
+   "strength": "mild",
+   "plain": "Developers are talking about Shopify more than usual.",
+   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
+   "why": "Developers talk about the platforms they build on.",
+   "dataThrough": "Dec 24, 2026",
    "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
+    "name": "Hacker News (Algolia search API)",
+    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
    },
    "testStatus": {
     "label": "Tested: no predictive power found",
     "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-GOOGL-gemini-curiosity"
+    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
    },
-   "url": "https://theotherdata.com/#/GOOGL"
+   "url": "https://theotherdata.com/#/SHOP"
   },
   {
    "ticker": "WMT",
@@ -60,12 +60,38 @@
    "url": "https://theotherdata.com/#/WMT"
   },
   {
+   "ticker": "GOOGL",
+   "company": "Alphabet (Google)",
+   "id": "gemini-curiosity",
+   "signal": "Gemini curiosity",
+   "change": "−27% (66,914 → 48,674)",
+   "pct": -27.3,
+   "direction": "down",
+   "basis": "vs the 28 days before",
+   "reading": "headwind",
+   "strength": "notable",
+   "plain": "Curiosity about Gemini is fading versus recent weeks.",
+   "what": "How many people look up “Google Gemini” on Wikipedia each day.",
+   "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
+   "dataThrough": "Dec 23, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-GOOGL-gemini-curiosity"
+   },
+   "url": "https://theotherdata.com/#/GOOGL"
+  },
+  {
    "ticker": "MSFT",
    "company": "Microsoft",
    "id": "copilot-curiosity",
    "signal": "Copilot curiosity",
-   "change": "−26% (30,166 → 22,296)",
-   "pct": -26.1,
+   "change": "−25% (29,552 → 22,135)",
+   "pct": -25.1,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -73,7 +99,7 @@
    "plain": "Curiosity about Copilot is fading versus recent weeks.",
    "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
    "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
-   "dataThrough": "Dec 22, 2026",
+   "dataThrough": "Dec 23, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
@@ -110,46 +136,20 @@
     "url": "https://theotherdata.com/scoreboard#s-LLY-tirzepatide-reports"
    },
    "url": "https://theotherdata.com/#/LLY"
-  },
-  {
-   "ticker": "META",
-   "company": "Meta Platforms",
-   "id": "instagram-curiosity",
-   "signal": "Instagram curiosity",
-   "change": "−23% (536.42K → 415.48K)",
-   "pct": -22.5,
-   "direction": "down",
-   "basis": "vs the 28 days before",
-   "reading": "headwind",
-   "strength": "mild",
-   "plain": "Interest in Instagram is cooling off.",
-   "what": "How many people look up “Instagram” on Wikipedia each day.",
-   "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 22, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
-   },
-   "url": "https://theotherdata.com/#/META"
   }
  ],
  "story": {
-  "ticker": "GOOGL",
-  "company": "Alphabet (Google)",
-  "signal": "Gemini curiosity",
-  "title": "Gemini curiosity fell 29% (69,354 → 49,484) (vs the 28 days before)",
+  "ticker": "SHOP",
+  "company": "Shopify",
+  "signal": "Developer chatter about Shopify",
+  "title": "Developer chatter about Shopify rose 43% (28 → 40) (vs the 4 weeks before)",
   "paragraphs": [
-   "How many people look up “Google Gemini” on Wikipedia each day. It is a free, public stand-in for search interest: when curiosity spikes, pageviews usually spike too.",
-   "Why it might matter for Alphabet (Google): gemini is Google's answer to ChatGPT and the AI layer inside Search. Rising public curiosity is a free read on whether regular people are noticing it.",
-   "What it shows now: curiosity about Gemini is fading versus recent weeks.",
+   "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read. It is a rough gauge of developer chatter.",
+   "Why it might matter for Shopify: developers talk about the platforms they build on. A rise in chatter often follows big product launches; a slump can mean attention has moved elsewhere.",
+   "What it shows now: developers are talking about Shopify more than usual.",
    "Test status: Tested: no predictive power found. In our backtest this signal did not predict the stock better than chance."
   ],
-  "url": "https://theotherdata.com/#/GOOGL"
+  "url": "https://theotherdata.com/#/SHOP"
  },
  "trackLine": "In our backtest (Jan 2023–Oct 2026), the stock moved the way the lean pointed over the next month 49.6% of the time (537 of 1083). Beat the market (did it do better than the S&P 500 over the same month, the tougher test): 49.2% (529 of 1075). That's about a coin flip, so treat these as conversation starters, not predictions. Live since Oct 7, 2026: 77 of 172 right on up/down, 87 of 172 beat the market.",
  "links": {
