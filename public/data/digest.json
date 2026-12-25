@@ -2,8 +2,8 @@
  "version": 1,
  "issueId": "2026-W52",
  "weekOf": "Dec 21, 2026",
- "generatedAt": "2026-12-25T00:36:04.437Z",
- "dataUpdatedAt": "2026-12-25T00:24:10.928Z",
+ "generatedAt": "2026-12-25T11:57:55.005Z",
+ "dataUpdatedAt": "2026-12-25T11:39:59.946Z",
  "subject": "This week's strangest signals: Egg prices, Gemini curiosity, Copilot curiosity",
  "preheader": "Egg prices for Walmart: −28% ($3.17/dozen → $2.30/dozen) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
@@ -38,8 +38,8 @@
    "company": "Alphabet (Google)",
    "id": "gemini-curiosity",
    "signal": "Gemini curiosity",
-   "change": "−27% (66,914 → 48,674)",
-   "pct": -27.3,
+   "change": "−24% (63,770 → 48,156)",
+   "pct": -24.5,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -47,7 +47,7 @@
    "plain": "Curiosity about Gemini is fading versus recent weeks.",
    "what": "How many people look up “Google Gemini” on Wikipedia each day.",
    "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 23, 2026",
+   "dataThrough": "Dec 24, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
@@ -64,8 +64,8 @@
    "company": "Microsoft",
    "id": "copilot-curiosity",
    "signal": "Copilot curiosity",
-   "change": "−25% (29,552 → 22,135)",
-   "pct": -25.1,
+   "change": "−24% (28,946 → 21,878)",
+   "pct": -24.4,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -73,7 +73,7 @@
    "plain": "Curiosity about Copilot is fading versus recent weeks.",
    "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
    "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
-   "dataThrough": "Dec 23, 2026",
+   "dataThrough": "Dec 24, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
@@ -84,6 +84,32 @@
     "url": "https://theotherdata.com/scoreboard#s-MSFT-copilot-curiosity"
    },
    "url": "https://theotherdata.com/#/MSFT"
+  },
+  {
+   "ticker": "RBLX",
+   "company": "Roblox",
+   "id": "roblox-curiosity",
+   "signal": "Roblox curiosity",
+   "change": "−24% (236.23K → 180.31K)",
+   "pct": -23.7,
+   "direction": "down",
+   "basis": "vs the 28 days before",
+   "reading": "headwind",
+   "strength": "mild",
+   "plain": "Interest in Roblox is cooling off.",
+   "what": "How many people look up “Roblox” on Wikipedia each day.",
+   "why": "Roblox lives on young players' attention.",
+   "dataThrough": "Dec 24, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Roblox"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-RBLX-roblox-curiosity"
+   },
+   "url": "https://theotherdata.com/#/RBLX"
   },
   {
    "ticker": "LLY",
@@ -110,32 +136,6 @@
     "url": "https://theotherdata.com/scoreboard#s-LLY-tirzepatide-reports"
    },
    "url": "https://theotherdata.com/#/LLY"
-  },
-  {
-   "ticker": "META",
-   "company": "Meta Platforms",
-   "id": "instagram-curiosity",
-   "signal": "Instagram curiosity",
-   "change": "−20% (518.33K → 412.99K)",
-   "pct": -20.3,
-   "direction": "down",
-   "basis": "vs the 28 days before",
-   "reading": "headwind",
-   "strength": "mild",
-   "plain": "Interest in Instagram is cooling off.",
-   "what": "How many people look up “Instagram” on Wikipedia each day.",
-   "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
-   "dataThrough": "Dec 23, 2026",
-   "source": {
-    "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
-   },
-   "url": "https://theotherdata.com/#/META"
   }
  ],
  "story": {
