@@ -2,37 +2,11 @@
  "version": 1,
  "issueId": "2026-W52",
  "weekOf": "Dec 21, 2026",
- "generatedAt": "2026-12-24T19:06:21.967Z",
- "dataUpdatedAt": "2026-12-24T18:59:20.331Z",
- "subject": "This week's strangest signals: Developer chatter about Shopify, Egg prices, Gemini curiosity",
- "preheader": "Developer chatter about Shopify for Shopify: +88% (32 → 60) vs the 4 weeks before. Plus 4 more offbeat moves, explained in plain English.",
+ "generatedAt": "2026-12-25T00:36:04.437Z",
+ "dataUpdatedAt": "2026-12-25T00:24:10.928Z",
+ "subject": "This week's strangest signals: Egg prices, Gemini curiosity, Copilot curiosity",
+ "preheader": "Egg prices for Walmart: −28% ($3.17/dozen → $2.30/dozen) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
-  {
-   "ticker": "SHOP",
-   "company": "Shopify",
-   "id": "dev-chatter",
-   "signal": "Developer chatter about Shopify",
-   "change": "+88% (32 → 60)",
-   "pct": 87.5,
-   "direction": "up",
-   "basis": "vs the 4 weeks before",
-   "reading": "tailwind",
-   "strength": "notable",
-   "plain": "Developers are talking about Shopify more than usual.",
-   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Developers talk about the platforms they build on.",
-   "dataThrough": "Dec 24, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
-   },
-   "url": "https://theotherdata.com/#/SHOP"
-  },
   {
    "ticker": "WMT",
    "company": "Walmart",
@@ -136,20 +110,46 @@
     "url": "https://theotherdata.com/scoreboard#s-LLY-tirzepatide-reports"
    },
    "url": "https://theotherdata.com/#/LLY"
+  },
+  {
+   "ticker": "META",
+   "company": "Meta Platforms",
+   "id": "instagram-curiosity",
+   "signal": "Instagram curiosity",
+   "change": "−20% (518.33K → 412.99K)",
+   "pct": -20.3,
+   "direction": "down",
+   "basis": "vs the 28 days before",
+   "reading": "headwind",
+   "strength": "mild",
+   "plain": "Interest in Instagram is cooling off.",
+   "what": "How many people look up “Instagram” on Wikipedia each day.",
+   "why": "Instagram is Meta's biggest ad engine after Facebook itself.",
+   "dataThrough": "Dec 23, 2026",
+   "source": {
+    "name": "Wikimedia pageviews API",
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Instagram"
+   },
+   "testStatus": {
+    "label": "Tested: no predictive power found",
+    "status": "tested",
+    "url": "https://theotherdata.com/scoreboard#s-META-instagram-curiosity"
+   },
+   "url": "https://theotherdata.com/#/META"
   }
  ],
  "story": {
-  "ticker": "SHOP",
-  "company": "Shopify",
-  "signal": "Developer chatter about Shopify",
-  "title": "Developer chatter about Shopify rose 88% (32 → 60) (vs the 4 weeks before)",
+  "ticker": "WMT",
+  "company": "Walmart",
+  "signal": "Egg prices",
+  "title": "Egg prices fell 28% ($3.17/dozen → $2.30/dozen) (vs the same period last year)",
   "paragraphs": [
-   "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read. It is a rough gauge of developer chatter.",
-   "Why it might matter for Shopify: developers talk about the platforms they build on. A rise in chatter often follows big product launches; a slump can mean attention has moved elsewhere.",
-   "What it shows now: developers are talking about Shopify more than usual.",
+   "What a dozen eggs costs at the store on average, from the Bureau of Labor Statistics. Eggs are a famously visible grocery price.",
+   "Why it might matter for Walmart: when grocery bills jump, shoppers have historically traded down to discount grocers, and Walmart is the biggest one. Pricier eggs can mean more trips to Walmart, though it also squeezes margins.",
+   "What it shows now: grocery staples are cheaper than a year ago, easing the pressure to trade down.",
    "Test status: Tested: no predictive power found. In our backtest this signal did not predict the stock better than chance."
   ],
-  "url": "https://theotherdata.com/#/SHOP"
+  "url": "https://theotherdata.com/#/WMT"
  },
  "trackLine": "In our backtest (Jan 2023–Oct 2026), the stock moved the way the lean pointed over the next month 49.6% of the time (537 of 1083). Beat the market (did it do better than the S&P 500 over the same month, the tougher test): 49.2% (529 of 1075). That's about a coin flip, so treat these as conversation starters, not predictions. Live since Oct 7, 2026: 77 of 172 right on up/down, 87 of 172 beat the market.",
  "links": {
