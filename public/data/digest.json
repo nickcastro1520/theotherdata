@@ -2,37 +2,11 @@
  "version": 1,
  "issueId": "2026-W52",
  "weekOf": "Dec 21, 2026",
- "generatedAt": "2026-12-27T00:03:48.954Z",
- "dataUpdatedAt": "2026-12-26T23:48:52.826Z",
- "subject": "This week's strangest signals: Developer chatter about Shopify, Egg prices, Copilot curiosity",
- "preheader": "Developer chatter about Shopify for Shopify: −36% (33 → 21) vs the 4 weeks before. Plus 4 more offbeat moves, explained in plain English.",
+ "generatedAt": "2026-12-27T06:11:49.113Z",
+ "dataUpdatedAt": "2026-12-27T06:05:42.508Z",
+ "subject": "This week's strangest signals: Egg prices, Copilot curiosity, Roblox curiosity",
+ "preheader": "Egg prices for Walmart: −28% ($3.17/dozen → $2.30/dozen) vs the same period last year. Plus 4 more offbeat moves, explained in plain English.",
  "picks": [
-  {
-   "ticker": "SHOP",
-   "company": "Shopify",
-   "id": "dev-chatter",
-   "signal": "Developer chatter about Shopify",
-   "change": "−36% (33 → 21)",
-   "pct": -36.4,
-   "direction": "down",
-   "basis": "vs the 4 weeks before",
-   "reading": "headwind",
-   "strength": "mild",
-   "plain": "Developer chatter about Shopify has quieted.",
-   "what": "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read.",
-   "why": "Developers talk about the platforms they build on.",
-   "dataThrough": "Dec 26, 2026",
-   "source": {
-    "name": "Hacker News (Algolia search API)",
-    "url": "https://hn.algolia.com/?dateRange=pastMonth&query=shopify&type=story"
-   },
-   "testStatus": {
-    "label": "Tested: no predictive power found",
-    "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-SHOP-dev-chatter"
-   },
-   "url": "https://theotherdata.com/#/SHOP"
-  },
   {
    "ticker": "WMT",
    "company": "Walmart",
@@ -64,16 +38,16 @@
    "company": "Microsoft",
    "id": "copilot-curiosity",
    "signal": "Copilot curiosity",
-   "change": "−25% (28,665 → 21,609)",
-   "pct": -24.6,
+   "change": "−24% (28,366 → 21,640)",
+   "pct": -23.7,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
-   "strength": "notable",
+   "strength": "mild",
    "plain": "Curiosity about Copilot is fading versus recent weeks.",
    "what": "How many people look up “Microsoft Copilot” on Wikipedia each day.",
    "why": "Copilot is Microsoft's big AI bet for Office and Windows.",
-   "dataThrough": "Dec 25, 2026",
+   "dataThrough": "Dec 26, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Microsoft_Copilot"
@@ -90,8 +64,8 @@
    "company": "Roblox",
    "id": "roblox-curiosity",
    "signal": "Roblox curiosity",
-   "change": "−24% (234.6K → 179.28K)",
-   "pct": -23.6,
+   "change": "−23% (232.86K → 179.35K)",
+   "pct": -23,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
@@ -99,7 +73,7 @@
    "plain": "Interest in Roblox is cooling off.",
    "what": "How many people look up “Roblox” on Wikipedia each day.",
    "why": "Roblox lives on young players' attention.",
-   "dataThrough": "Dec 25, 2026",
+   "dataThrough": "Dec 26, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
     "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Roblox"
@@ -112,44 +86,70 @@
    "url": "https://theotherdata.com/#/RBLX"
   },
   {
-   "ticker": "GOOGL",
-   "company": "Alphabet (Google)",
-   "id": "gemini-curiosity",
-   "signal": "Gemini curiosity",
-   "change": "−24% (62,252 → 47,618)",
-   "pct": -23.5,
+   "ticker": "LLY",
+   "company": "Eli Lilly",
+   "id": "tirzepatide-reports",
+   "signal": "Mounjaro/Zepbound usage footprint",
+   "change": "+13% (17,787 → 20,108)",
+   "pct": 13,
+   "direction": "up",
+   "basis": "vs the same period last year",
+   "reading": "tailwind",
+   "strength": "mild",
+   "plain": "The drug's footprint is growing versus a year ago.",
+   "what": "Reports of side effects filed with the FDA that mention tirzepatide, Lilly's blockbuster weight-loss and diabetes drug.",
+   "why": "More patients means more reports, so the trend is a rough, unusual proxy for how fast use is growing.",
+   "dataThrough": "Sep 2026",
+   "source": {
+    "name": "openFDA (U.S. Food & Drug Administration)",
+    "url": "https://open.fda.gov/apis/drug/event/"
+   },
+   "testStatus": {
+    "label": "Not tested yet",
+    "status": "untested",
+    "url": "https://theotherdata.com/scoreboard#s-LLY-tirzepatide-reports"
+   },
+   "url": "https://theotherdata.com/#/LLY"
+  },
+  {
+   "ticker": "AMD",
+   "company": "AMD",
+   "id": "ryzen-curiosity",
+   "signal": "Ryzen curiosity",
+   "change": "−22% (16,024 → 12,427)",
+   "pct": -22.4,
    "direction": "down",
    "basis": "vs the 28 days before",
    "reading": "headwind",
    "strength": "mild",
-   "plain": "Curiosity about Gemini is fading versus recent weeks.",
-   "what": "How many people look up “Google Gemini” on Wikipedia each day.",
-   "why": "Gemini is Google's answer to ChatGPT and the AI layer inside Search.",
-   "dataThrough": "Dec 25, 2026",
+   "plain": "Interest in Ryzen chips is cooling off.",
+   "what": "How many people look up “Ryzen” on Wikipedia each day.",
+   "why": "Ryzen is AMD's processor brand for PCs and laptops.",
+   "dataThrough": "Dec 26, 2026",
    "source": {
     "name": "Wikimedia pageviews API",
-    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Google_Gemini"
+    "url": "https://pageviews.wmcloud.org/?project=en.wikipedia.org&platform=all-access&agent=user&range=latest-90&pages=Ryzen"
    },
    "testStatus": {
     "label": "Tested: no predictive power found",
     "status": "tested",
-    "url": "https://theotherdata.com/scoreboard#s-GOOGL-gemini-curiosity"
+    "url": "https://theotherdata.com/scoreboard#s-AMD-ryzen-curiosity"
    },
-   "url": "https://theotherdata.com/#/GOOGL"
+   "url": "https://theotherdata.com/#/AMD"
   }
  ],
  "story": {
-  "ticker": "SHOP",
-  "company": "Shopify",
-  "signal": "Developer chatter about Shopify",
-  "title": "Developer chatter about Shopify fell 36% (33 → 21) (vs the 4 weeks before)",
+  "ticker": "WMT",
+  "company": "Walmart",
+  "signal": "Egg prices",
+  "title": "Egg prices fell 28% ($3.17/dozen → $2.30/dozen) (vs the same period last year)",
   "paragraphs": [
-   "How often “shopify” shows up in stories posted to Hacker News, the news board many software engineers read. It is a rough gauge of developer chatter.",
-   "Why it might matter for Shopify: developers talk about the platforms they build on. A rise in chatter often follows big product launches; a slump can mean attention has moved elsewhere.",
-   "What it shows now: developer chatter about Shopify has quieted.",
+   "What a dozen eggs costs at the store on average, from the Bureau of Labor Statistics. Eggs are a famously visible grocery price.",
+   "Why it might matter for Walmart: when grocery bills jump, shoppers have historically traded down to discount grocers, and Walmart is the biggest one. Pricier eggs can mean more trips to Walmart, though it also squeezes margins.",
+   "What it shows now: grocery staples are cheaper than a year ago, easing the pressure to trade down.",
    "Test status: Tested: no predictive power found. In our backtest this signal did not predict the stock better than chance."
   ],
-  "url": "https://theotherdata.com/#/SHOP"
+  "url": "https://theotherdata.com/#/WMT"
  },
  "trackLine": "In our backtest (Jan 2023–Oct 2026), the stock moved the way the lean pointed over the next month 49.6% of the time (537 of 1083). Beat the market (did it do better than the S&P 500 over the same month, the tougher test): 49.2% (529 of 1075). That's about a coin flip, so treat these as conversation starters, not predictions. Live since Oct 7, 2026: 77 of 172 right on up/down, 87 of 172 beat the market.",
  "links": {
