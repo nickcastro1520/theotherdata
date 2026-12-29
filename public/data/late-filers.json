@@ -1,12 +1,20 @@
 {
- "generatedAt": "2026-12-28T21:32:35.654Z",
+ "generatedAt": "2026-12-29T18:53:58.810Z",
  "windowDays": 30,
- "indexDaysRead": 18,
- "count": 26,
+ "indexDaysRead": 19,
+ "count": 27,
  "unmappedFilings": 7,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
+  {
+   "ticker": "GSTX",
+   "company": "Graphene & Solar Technologies Ltd",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-28",
+   "link": "https://www.sec.gov/Archives/edgar/data/1497649/000190359626000460/0001903596-26-000460-index.htm"
+  },
   {
    "ticker": "IHT",
    "company": "INNSUITES HOSPITALITY TRUST",
