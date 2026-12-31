@@ -1,12 +1,140 @@
 {
- "generatedAt": "2026-12-30T18:29:48.589Z",
+ "generatedAt": "2026-12-31T18:51:00.262Z",
  "windowDays": 30,
- "indexDaysRead": 19,
- "count": 27,
- "unmappedFilings": 7,
+ "indexDaysRead": 20,
+ "count": 41,
+ "unmappedFilings": 8,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
+  {
+   "ticker": "CVM",
+   "company": "CEL SCI CORP",
+   "exchange": "NYSE",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/725363/000165495426010891/0001654954-26-010891-index.htm"
+  },
+  {
+   "ticker": "FUNI",
+   "company": "Hypha Labs, Inc.",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/1502966/000149315226058827/0001493152-26-058827-index.htm"
+  },
+  {
+   "ticker": "GIPL",
+   "company": "Global Innovative Platforms Inc.",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/1837774/000137647426000770/0001376474-26-000770-index.htm"
+  },
+  {
+   "ticker": "GNSS",
+   "company": "Genasys Inc.",
+   "exchange": "Nasdaq",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/924383/000119312526515288/0001193125-26-515288-index.htm"
+  },
+  {
+   "ticker": "GNVR",
+   "company": "Genvor Inc",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/1792941/000121390026134129/0001213900-26-134129-index.htm"
+  },
+  {
+   "ticker": "KPEA",
+   "company": "Kun Peng International Ltd.",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/1502557/000149315226058825/0001493152-26-058825-index.htm"
+  },
+  {
+   "ticker": "MGSD",
+   "company": "Maitong Sunshine Cultural Development Co., Ltd",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/2003750/000121390026133812/0001213900-26-133812-index.htm"
+  },
+  {
+   "ticker": "RGBP",
+   "company": "Regen BioPharma Inc",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/1589150/000149315226058877/0001493152-26-058877-index.htm"
+  },
+  {
+   "ticker": "VWAV",
+   "company": "VisionWave Holdings, Inc.",
+   "exchange": "Nasdaq",
+   "form": "NT 10-K",
+   "filed": "2026-12-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/2038439/000173112226001583/0001731122-26-001583-index.htm"
+  },
+  {
+   "ticker": "BDTB",
+   "company": "Bodhi Tree Biotechnology Inc",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/2041531/000182912626013915/0001829126-26-013915-index.htm"
+  },
+  {
+   "ticker": "FWFW",
+   "company": "FLYWHEEL ADVANCED TECHNOLOGY, INC.",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/1492617/000149315226058570/0001493152-26-058570-index.htm"
+  },
+  {
+   "ticker": "GVAI",
+   "company": "Goodvision AI Holding Ltd",
+   "exchange": "Nasdaq",
+   "form": "NT 10-K",
+   "filed": "2026-12-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226058620/0001493152-26-058620-index.htm"
+  },
+  {
+   "ticker": "PCMC",
+   "company": "PUBLIC CO MANAGEMENT CORP",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/1141964/000121465926015857/0001214659-26-015857-index.htm"
+  },
+  {
+   "ticker": "RR",
+   "company": "RICHTECH ROBOTICS INC.",
+   "exchange": "Nasdaq",
+   "form": "NT 10-K",
+   "filed": "2026-12-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026133566/0001213900-26-133566-index.htm"
+  },
+  {
+   "ticker": "VDTA",
+   "company": "Vertical Data Inc.",
+   "exchange": "OTC",
+   "form": "NT 10-K",
+   "filed": "2026-12-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/2033264/000149315226058607/0001493152-26-058607-index.htm"
+  },
+  {
+   "ticker": "YCBD",
+   "company": "cbdMD, Inc.",
+   "exchange": "NYSE",
+   "form": "NT 10-K",
+   "filed": "2026-12-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/1644903/000143774926040826/0001437749-26-040826-index.htm"
+  },
   {
    "ticker": "GSTX",
    "company": "Graphene & Solar Technologies Ltd",
@@ -206,22 +334,6 @@
    "form": "NT 10-K",
    "filed": "2026-12-01",
    "link": "https://www.sec.gov/Archives/edgar/data/1071840/000117184326007801/0001171843-26-007801-index.htm"
-  },
-  {
-   "ticker": "AERA",
-   "company": "AI Era Corp.",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-11-30",
-   "link": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000373/0001663577-26-000373-index.htm"
-  },
-  {
-   "ticker": "SKYI",
-   "company": "Sky Century Investment, Inc.",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-11-30",
-   "link": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000016/0001555017-26-000016-index.htm"
   }
  ]
 }
