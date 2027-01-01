@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-31T18:51:00.262Z",
+ "generatedAt": "2027-01-01T18:53:25.723Z",
  "windowDays": 30,
  "indexDaysRead": 20,
- "count": 41,
- "unmappedFilings": 8,
+ "count": 38,
+ "unmappedFilings": 9,
  "source": "SEC EDGAR daily form index (NT 10-K, NT 10-Q), tickers from SEC company_tickers_exchange.json",
  "sourceUrl": "https://www.sec.gov/Archives/edgar/daily-index/",
  "items": [
@@ -168,14 +168,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1414382/000147793226007564/0001477932-26-007564-index.htm"
   },
   {
-   "ticker": "GAFC",
-   "company": "Guru App Factory Corp",
-   "exchange": "OTC",
-   "form": "NT 10-Q",
-   "filed": "2026-12-15",
-   "link": "https://www.sec.gov/Archives/edgar/data/1989788/000168316826009546/0001683168-26-009546-index.htm"
-  },
-  {
    "ticker": "GPOX",
    "company": "GPO Plus, Inc.",
    "exchange": "OTC",
@@ -318,22 +310,6 @@
    "form": "NT 10-Q",
    "filed": "2026-12-04",
    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
-  },
-  {
-   "ticker": "PTIV",
-   "company": "Pineapple Financial Inc.",
-   "exchange": "NYSE",
-   "form": "NT 10-K",
-   "filed": "2026-12-01",
-   "link": "https://www.sec.gov/Archives/edgar/data/1938109/000149315226054841/0001493152-26-054841-index.htm"
-  },
-  {
-   "ticker": "WNDW",
-   "company": "SolarWindow Technologies, Inc.",
-   "exchange": "OTC",
-   "form": "NT 10-K",
-   "filed": "2026-12-01",
-   "link": "https://www.sec.gov/Archives/edgar/data/1071840/000117184326007801/0001171843-26-007801-index.htm"
   }
  ]
 }
